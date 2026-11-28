@@ -1,0 +1,11 @@
+Feature,Importance
+skill_overlap,0.5893534831880463
+seniority_difference,0.13717841123014635
+required_skill_count,0.08158289161392004
+matched_skill_count,0.0543086071328981
+required_experience,0.04379906737293956
+experience_difference,0.04074796953448287
+experience_years,0.030499641200221986
+job_seniority_level,0.01706242805646501
+candidate_seniority_level,0.004137911245782496
+domain_match,0.0013295894250973785

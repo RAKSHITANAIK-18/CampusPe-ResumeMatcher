@@ -1,0 +1,44 @@
+job_function,Records,MAE,Actual_Mean,Predicted_Mean
+Advertising,1,7.455,61.0,68.46
+"Advertising, Business Development, and Sales",2,4.0,69.0,69.2
+"Advertising, Marketing, and Strategy/Planning",3,3.478,66.0,67.76
+Analyst,18,6.7,73.89,72.18
+"Analyst, Business Development, and Consulting",7,4.117,73.43,71.78
+Business Development,1,12.498,78.0,65.5
+Business Development and Sales,5,2.671,63.0,65.67
+Consulting,2,3.272,71.5,69.92
+"Consulting, Information Technology, and Sales",3,2.474,62.0,64.02
+"Customer Service, Advertising, and Administrative",2,6.0,72.0,68.75
+"Customer Service, Other, and General Business",1,3.752,65.0,68.75
+"Design, Art/Creative, and Information Technology",1,3.665,63.0,66.67
+Engineering,27,5.82,68.81,70.64
+Engineering and Information Technology,414,5.517,70.75,71.07
+"Engineering, Information Technology, and Project Management",1,3.356,71.0,67.64
+"Engineering, Information Technology, and Science",2,7.202,65.5,72.7
+Finance,5,4.633,69.4,72.57
+Finance and Sales,4,3.936,64.0,67.73
+Human Resources,12,4.187,62.17,65.95
+Human Resources and Management,2,5.234,59.5,64.73
+Human Resources and Manufacturing,4,6.424,65.5,67.19
+Information Technology,221,5.781,70.19,70.75
+Information Technology and Consulting,1,5.995,64.0,69.99
+Information Technology and Engineering,21,7.376,75.81,70.86
+Information Technology and Finance,3,4.286,72.33,74.52
+Information Technology and Product Management,7,5.434,70.86,71.15
+"Information Technology, Consulting, and Business Development",1,7.508,60.0,67.51
+Management,7,7.581,71.14,67.89
+Management and Manufacturing,11,3.909,63.55,67.4
+Marketing,2,1.558,70.5,68.94
+Marketing and Sales,12,3.855,65.0,68.25
+Other,36,6.787,69.19,69.4
+Product Management,11,5.358,71.0,67.27
+Product Management and Marketing,24,4.115,70.96,68.86
+Production and Engineering,2,6.0,67.0,67.54
+Project Management and Customer Service,2,5.459,63.5,68.96
+Project Management and Information Technology,9,9.196,75.0,68.16
+Research,2,3.234,62.0,65.23
+Sales,15,4.636,68.73,68.74
+Sales and Business Development,37,5.233,63.38,67.71
+Sales and Marketing,1,4.928,63.0,67.93
+"Sales, General Business, and Education",2,9.26,72.0,66.81
+"Sales, Marketing, and Business Development",2,2.411,64.0,66.41

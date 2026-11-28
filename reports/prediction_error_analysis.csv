@@ -1,0 +1,947 @@
+profile_id,title,job_function,Actual_Score,Predicted_Score,Absolute_Error
+153,Program Manager,Project Management and Information Technology,90,69.20815726535619,20.791842734643808
+159,Program Manager,Project Management and Information Technology,89,68.45515878886155,20.544841211138447
+165,Full Stack Developer,Information Technology and Engineering,88,69.33728398548391,18.662716014516093
+178,Node Developer,Engineering and Information Technology,88,69.5197718917782,18.480228108221795
+129,Android / IOS Application Developer,Engineering and Information Technology,89,70.92627432396594,18.07372567603406
+61,Software Engineer I,Information Technology and Engineering,86,67.96046457682715,18.03953542317285
+149,Program Manager,Project Management and Information Technology,84,67.03290191319175,16.96709808680825
+129,Frontend Developer – Power Apps,Engineering and Information Technology,86,69.49232388576385,16.507676114236148
+133,Software Development Engineer - Frontend,Engineering and Information Technology,86,69.92864367510026,16.07135632489974
+79,"Associate Specialist, Data Analytics",Information Technology,88,72.15628607394105,15.843713926058953
+126,SDE 1 - Android,Information Technology and Engineering,85,69.524088093157,15.475911906842995
+79,Data Analyst,Information Technology,83,67.5839399342013,15.416060065798703
+138,Associate Mobile Developer,Information Technology,83,67.73267227891007,15.267327721089927
+31,Looking for a front end engineer to join our Bangalore team,Engineering and Information Technology,96,80.79207942389992,15.20792057610008
+138,Android Developer,Other,85,69.86777008712163,15.132229912878373
+85,Data Analyst,Information Technology,83,67.96046457682715,15.03953542317285
+129,Android Developer,Engineering and Information Technology,86,71.02120729666983,14.978792703330171
+76,Mobile Game Developer | Remote,Engineering and Information Technology,82,67.10011750017982,14.89988249982018
+31,Frontend Engineer,Engineering,88,73.23921784642395,14.760782153576045
+79,Data Analyst (LAAD or APLD),Analyst,84,69.3133592170423,14.686640782957696
+94,Software Developer Engineer,Information Technology and Engineering,81,66.4027500148506,14.597249985149404
+85,Data Engineer,Information Technology,94,79.41910043592553,14.580899564074471
+85,Data analyst - Associate 2,Information Technology,82,67.43165763136697,14.568342368633026
+76,"Technical Product Manager, LLM/ML Domain",Product Management and Marketing,78,63.447421942239664,14.552578057760336
+79,Software Engineer,Engineering and Information Technology,84,69.49232388576385,14.507676114236148
+56,Materials Manager,"Sales, General Business, and Education",82,67.55220249235802,14.44779750764198
+79,Senior Snowflake Developer,Other,83,68.90167418176144,14.098325818238564
+68,React Developer,Engineering and Information Technology,88,74.12398340372874,13.876016596271256
+166,Senior Product Manager,Product Management,83,69.27722079459848,13.722779205401523
+85,Senior Data Analyst,Information Technology,85,71.34188099706512,13.658119002934882
+85,Data Analyst [Fixed Term Contract- 12 months],Sales,85,71.38592004257474,13.614079957425261
+56,ReactJS Developer,Engineering and Information Technology,87,73.38923217719275,13.610767822807247
+83,Devops Engineer (AWS),Engineering and Information Technology,66,79.59555498173188,13.59555498173188
+70,Software Engineer,Information Technology and Engineering,88,74.41321740423825,13.586782595761747
+96,Data Analyst (LAAD or APLD),Analyst,82,68.49464816792798,13.505351832072023
+31,React Developer,Engineering and Information Technology,88,74.59760015527613,13.402399844723874
+68,Returnship Opportunity - .Net / Angular (front end technologies) - Developer,Engineering and Information Technology,83,69.61364156693554,13.386358433064458
+138,Android Developer - Shenzhen based,Information Technology,83,69.86777008712163,13.132229912878373
+129,Android Developer,Engineering and Information Technology,88,74.99359239617536,13.006407603824641
+96,Data Analyst – Microsoft Fabric/Pyspark,Information Technology,82,69.14185948519585,12.858140514804148
+96,Data Engineer,Information Technology,91,78.2680686623321,12.731931337667902
+79,Data Analytics Trainee,Information Technology,82,69.3133592170423,12.686640782957696
+19,Full Stack Developer,Engineering and Information Technology,82,69.32248363637389,12.677516363626111
+79,Frontend MDM Senior Engineer,Engineering and Information Technology,62,74.59760015527613,12.597600155276126
+159,"Program Manager/Senior Member, Program Management (GAI Tech)",Management,81,68.4105019171876,12.589498082812398
+68,Front-End Developer,Engineering and Information Technology,84,71.44704416417224,12.55295583582776
+31,Frontend Software Engineer,Engineering and Information Technology,86,73.46471857320175,12.53528142679825
+31,MAUI Developer,Engineering and Information Technology,82,69.49232388576385,12.507676114236148
+68,Brand Promoter,Business Development,78,65.50222250181451,12.497777498185485
+70,Software Engineer,Engineering,80,67.50253968840921,12.497460311590785
+96,Data Analyst [Fixed Term Contract- 12 months],Sales,82,69.58494143634594,12.415058563654057
+66,Software Developer (Freshers) Recruitment,Engineering and Information Technology,81,68.60039974804626,12.399600251953743
+77,Data Analyst,Information Technology,80,67.66399589522385,12.336004104776151
+96,Data Analyst,"Analyst, Business Development, and Consulting",82,69.73796711792313,12.262032882076866
+129,Java Front End Developer,Information Technology,63,75.11788137028574,12.117881370285744
+138,SDE 1 - Android,Information Technology and Engineering,82,69.91287416376065,12.087125836239352
+126,Android Developer FT - Shanghai 安卓工程师 (全职) - 上海,Other,81,68.99803050856974,12.001969491430259
+76,IN_Associate_ Full Stack Developer (Frontend + Java)_Data and Analytics_Advisory_Mumbai,Engineering and Information Technology,81,69.05604720826292,11.943952791737075
+94,Frontend Developers,Engineering and Information Technology,66,77.91022003502891,11.910220035028914
+17,Java Developer,Engineering and Information Technology,67,78.89077012616715,11.890770126167155
+77,Data Engineer,Information Technology,64,75.88850804841199,11.888508048411992
+76,Data Analyst,Information Technology,85,73.11402611604375,11.885973883956254
+187,"Technical Product Manager, Observability Domain",Product Management and Marketing,62,73.85033521694066,11.850335216940664
+31,Android / IOS Application Developer,Engineering and Information Technology,83,71.19150461524951,11.808495384750486
+19,Software Engineer,Information Technology and Engineering,88,76.21176604929254,11.788233950707465
+31,Frontend Developer,Engineering and Information Technology,85,73.23921784642395,11.760782153576045
+79,"Data Analyst (SQL,HDFS, Hive)",Analyst,81,69.3133592170423,11.686640782957696
+94,DevOps Engineer (GCP),Engineering and Information Technology,68,79.65610571525724,11.65610571525724
+56,"Software Engineer, Commerce Frontend",Engineering and Information Technology,90,78.35072417835458,11.649275821645418
+17,"Software Engineer, Backend- Platform",Engineering and Information Technology,87,75.43340818303031,11.56659181696969
+79,"Staff Data Engineer – Display Marketing Team (Bangkok based, relocation provided)",Information Technology,81,69.46070972758726,11.539290272412742
+105,Fullstack Developer (Contract Based),Other,67,78.49019341258455,11.490193412584546
+10,Software Developer,Engineering and Information Technology,81,69.5197718917782,11.480228108221795
+136,MAUI Developer,Engineering and Information Technology,80,68.60039974804626,11.399600251953743
+79,Lead Angular Frontend Software Engineer,Engineering and Information Technology,60,71.36469280684575,11.364692806845753
+85,Data Analyst – Microsoft Fabric/Pyspark,Information Technology,82,70.70381894851776,11.296181051482236
+116,UI Angular Developer [DNA],Engineering and Information Technology,78,66.78958357250649,11.210416427493513
+178,Mobile Application Developer,Information Technology,60,71.19150461524951,11.191504615249514
+46,"Pessoa Desenvolvedora Full Stack (G1, Globo.com, Gshow, Globoplay, GE, Cartola)",Information Technology,78,66.82396419090168,11.176035809098323
+70,DEVOPS ENGINEER L4,Engineering and Information Technology,78,66.86792385491937,11.132076145080632
+165,Frontend Software Engineer,Engineering and Information Technology,62,73.07782266792694,11.077822667926938
+16,Software Developer,Engineering and Information Technology,81,69.92276005647362,11.07723994352638
+129,DEVELOPER L4,Engineering and Information Technology,80,68.99881107420934,11.001188925790657
+94,Applications Developer (Location - Chennai) - Fullstack Angular &amp; &gt;net,Engineering and Information Technology,66,76.96947078169613,10.969470781696131
+16,ios &amp; android 移动端工程师,Information Technology,59,69.91880707795558,10.918807077955577
+149,"Program Manager/Senior Member, Program Management (GAI Tech)",Management,78,67.08317801422169,10.916821985778313
+69,AI Full Stack Engineer,Information Technology,86,75.0846123462932,10.915387653706802
+126,DEVELOPER L4,Engineering and Information Technology,62,72.89584680980101,10.895846809801014
+70,Software Engineer,Engineering and Information Technology,88,77.11880088977398,10.88119911022602
+153,"Program Manager/Senior Member, Program Management (GAI Tech)",Management,80,69.16350039368224,10.836499606317759
+66,Software Engineer,Engineering and Information Technology,81,70.16702443844332,10.83297556155668
+17,Java API Developer,Engineering and Information Technology,81,70.16702443844332,10.83297556155668
+105,Java Developer,Information Technology,62,72.8315449938465,10.831544993846506
+56,Returnship Opportunity - .Net / Angular (front end technologies) - Developer,Engineering and Information Technology,81,70.18122653253509,10.818773467464908
+31,IN_Associate_ Full Stack Developer (Frontend + Java)_Data and Analytics_Advisory_Mumbai,Engineering and Information Technology,84,73.23921784642395,10.760782153576045
+56,"Intermediate Backend Engineer (C), Tenant Scale: Git",Engineering and Information Technology,82,71.30428548001585,10.69571451998415
+16,DevOps Engineer,Engineering and Information Technology,63,73.65749927789493,10.657499277894928
+138,Mobile App Developer,Engineering and Information Technology,79,68.4105019171876,10.589498082812398
+126,Senior Mobile App Engineer,Engineering and Information Technology,77,66.44259836627802,10.55740163372198
+175,Full Stack Developer,Information Technology,57,67.54494625106922,10.54494625106922
+94,Mobile Software Engineer (Native iOS &amp; Android),Information Technology,59,69.5224568186689,10.5224568186689
+94,"Data Engineer (PySpark, Database, Python)",Information Technology,83,72.59360879242281,10.406391207577187
+31,ios &amp; android 移动端工程师,Information Technology,64,74.40277593497257,10.402775934972567
+16,"Lead Software Engineer, Back End - L5 (Bangkok based - Relocation provided)",Engineering and Information Technology,81,70.62373616858318,10.376263831416821
+83,Android Developer,Information Technology,61,71.30428548001585,10.30428548001585
+83,Android Developer,Other,61,71.24341189203722,10.243411892037216
+83,Devops / System/ IT / Infrastrucutre Engineer,Engineering and Information Technology,68,78.19504015765838,10.195040157658383
+178,"Software Engineer, Mobile (Android)",Engineering,61,71.19150461524951,10.191504615249514
+178,Android Developer,Other,61,71.19150461524951,10.191504615249514
+94,"Staff Software Engineer (FinTech) - Back End (Bangkok based, Relocation provided)",Engineering and Information Technology,68,78.11395527309764,10.113955273097645
+77,Data &amp; Analytics Engineer,Information Technology,65,75.10141609546925,10.101416095469247
+183,Contingent Labor Manager,Other,77,66.9264208002995,10.073579199700504
+133,Frontend Developer,Information Technology and Product Management,80,69.92864367510026,10.071356324899739
+61,"Senior/Staff Machine Learning Engineer - Bidding (Bangkok based, relocation provided)",Engineering and Information Technology,81,70.97348732310611,10.026512676893887
+126,Flutter App Developer,Information Technology,59,69.02574789428556,10.025747894285558
+126,Mobile Application Developer,Information Technology,79,68.99803050856974,10.001969491430259
+19,"Staff Software Engineer (FinTech) - Back End (Bangkok based, Relocation provided)",Engineering and Information Technology,88,78.00800510691398,9.991994893086016
+16,Retail Sales Operations Associate,Sales and Business Development,58,67.97466667091892,9.974666670918921
+66,Retail Sales Operations Associate,Sales and Business Development,58,67.96046457682715,9.96046457682715
+66,Senior Product Manager,Product Management,79,69.1134478381129,9.886552161887096
+68,SAAS Developer,Information Technology,88,78.14939839522357,9.850601604776429
+85,Angular Developer - Front End,Engineering and Information Technology,78,68.19221838617794,9.807781613822058
+69,Principal Data Engineer – MDM &amp; Governance,Information Technology,81,71.20335811143087,9.796641888569127
+61,Frontend Developer,Engineering and Information Technology,90,80.25596155129497,9.744038448705027
+85,Data Engineer,Information Technology,82,72.26095591715028,9.739044082849716
+149,GRM Data Analyst,Finance,64,73.71360882617668,9.713608826176682
+70,Angular Developer,Engineering and Information Technology,78,68.39034448561652,9.609655514383476
+171,Full Stack Developer,Engineering and Information Technology,60,69.53604136619246,9.536041366192464
+178,Human Resources Manager,Human Resources and Manufacturing,76,66.53123801322067,9.468761986779327
+129,Retail Sales Operations Associate,Sales and Business Development,77,67.5839399342013,9.416060065798703
+151,Software Engineer,Information Technology,64,73.38276373367391,9.382763733673912
+10,"Software Engineer, Backend- Platform",Engineering and Information Technology,83,73.63099891287045,9.369001087129547
+129,"Smart Working - AI Powered Mobile App Developer, (Remote, Full-Time) [AS198] ( 2-0 yrs )",Engineering and Information Technology,77,67.64606039737173,9.353939602628273
+165,Associate Software Engineer,Engineering and Information Technology,60,69.33728398548391,9.337283985483907
+183,Full Stack developer,Information Technology and Finance,63,72.30775446627158,9.307754466271575
+76,Principal Data Engineer – MDM &amp; Governance,Information Technology,80,70.7032169488063,9.2967830511937
+69,"Applications Developer .Net, SQL &amp; Angular",Engineering and Information Technology,66,75.28575220098176,9.285752200981761
+68,Java Developer,Engineering and Information Technology,73,82.28479123232063,9.284791232320629
+116,DEVOPS ENGINEER L4,Engineering and Information Technology,76,66.7164105617941,9.283589438205894
+151,Data Analyst,Analyst,84,74.7257711858807,9.274228814119297
+96,Senior Snowflake Developer,Other,83,73.73584792870759,9.264152071292415
+57,Account Manager,"Customer Service, Advertising, and Administrative",78,68.75232951060622,9.247670489393784
+19,Backend Developer - PHP &amp; Laravel,Engineering and Information Technology,63,72.24138745766633,9.241387457666335
+96,Mobile Developer,Information Technology,59,68.23883119249126,9.238831192491261
+66,"Pessoa Desenvolvedora Full Stack (G1, Globo.com, Gshow, Globoplay, GE, Cartola)",Information Technology,82,72.77063987485542,9.22936012514458
+96,Junior Site Reliability Engineer,Other,60,69.21211706677553,9.212117066775534
+70,Full Stack Engineer - Java and React JS,Engineering and Information Technology,87,77.79167112904163,9.208328870958368
+96,Software Engineer - Backend,Engineering and Information Technology,82,72.79591111879282,9.204088881207184
+166,"Technical Product Manager, LLM/ML Domain",Product Management and Marketing,78,68.83443694249691,9.165563057503093
+17,Site Reliability Engineer,Engineering and Information Technology,68,77.15366854817331,9.153668548173314
+46,DEVELOPER L4,Engineering and Information Technology,76,66.86792385491937,9.132076145080632
+129,Android Developer,Other,80,70.92627432396594,9.073725676034059
+136,Senior Mobile App Engineer,Engineering and Information Technology,77,67.92635184340138,9.073648156598622
+125,Android Developer,Information Technology,60,69.05604720826292,9.056047208262925
+175,Android Developer,Information Technology,60,69.05604720826292,9.056047208262925
+183,Android Developer,Engineering and Information Technology,62,71.02120729666983,9.021207296669829
+61,Software Engineer - Data Science,Engineering and Information Technology,78,68.9830876747353,9.016912325264698
+66,Software Engineer (India),Engineering and Information Technology,84,75.00737538562731,8.992624614372687
+175,Android Developer,Information Technology,60,68.93081492158167,8.930814921581671
+171,Android Developer - Shenzhen based,Information Technology,60,68.86931832012812,8.869318320128116
+129,Mobile Engineer (Android),Engineering and Information Technology,78,69.20815726535619,8.791842734643808
+166,Senior Mobile App Engineer,Engineering and Information Technology,59,67.74412433962488,8.744124339624875
+165,Full Stack Software Engineer,Engineering and Information Technology,64,72.72169504349456,8.721695043494563
+76,Data Engineer,Information Technology,81,72.30911179922397,8.69088820077603
+171,Full-Stack Engineer,Engineering and Information Technology,61,69.66704343978883,8.667043439788827
+56,Fullstack PHP Developer,Engineering and Information Technology,68,76.66599800724833,8.665998007248334
+116,DevOps Engineer,Engineering and Information Technology,63,71.64351206558422,8.643512065584218
+46,Software Engineer (L1),Engineering and Information Technology,61,69.59151719880826,8.591517198808262
+85,DEVOPS ENGINEER,Engineering and Information Technology,65,73.50481952201531,8.50481952201531
+116,Principal Data Engineer – MDM &amp; Governance,Information Technology,66,74.4697401377682,8.469740137768198
+85,Java Developer,Engineering and Information Technology,69,77.44335742822189,8.443357428221887
+10,Web Developer,Information Technology,61,69.37137591673549,8.371375916735488
+46,Software Engineer(L1),Engineering and Information Technology,78,69.68166192942063,8.318338070579372
+159,Frontend Software Engineer,Engineering and Information Technology,65,73.29483245841378,8.29483245841378
+79,Data Analyst,Analyst,83,74.7257711858807,8.274228814119297
+31,UI Angular Developer [DNA],Engineering and Information Technology,83,74.77588288106307,8.224117118936931
+17,Backend Java Developer,Other,65,73.20057438210573,8.200574382105728
+79,Android Developer,Other,63,71.19150461524951,8.191504615249514
+70,Data Analyst (LAAD or APLD),Analyst,77,68.81241836694103,8.187581633058969
+69,DEVELOPER L4,Engineering and Information Technology,61,69.18542786030682,8.185427860306817
+83,ReactJs Developer,Engineering and Information Technology,63,71.18400666199435,8.184006661994346
+187,Backend Engineer,Information Technology,60,68.18238178903326,8.182381789033258
+57,Android Developer,Information Technology,66,74.137545643689,8.137545643688995
+66,Full Stack Development Lead,Information Technology,78,69.88543961651813,8.114560383481873
+133,Mobile Developer,Information Technology,78,69.92864367510026,8.071356324899739
+138,Mobile Developer,Information Technology,78,69.92864367510026,8.071356324899739
+77,ios &amp; android 移动端工程师,Information Technology,61,69.05604720826292,8.056047208262925
+79,Power Automate Developer,Information Technology,74,65.95910627690066,8.040893723099344
+31,Endpoint Engineer - Modern Endpoint &amp; Mobility,Engineering and Information Technology,75,66.96596361975936,8.034036380240636
+149,Mobile Engineer (Android),Engineering and Information Technology,59,67.03290191319175,8.03290191319175
+83,Software Developer Engineer,Information Technology and Engineering,76,67.98692809889671,8.013071901103288
+76,Full Stack Web Developer,Engineering,62,70.00268022240651,8.00268022240651
+126,"Intermediate Backend Engineer, SSCS: Supply Chain",Engineering and Information Technology,61,68.99803050856974,7.998030508569741
+83,Bagger,Other,60,67.98692809889671,7.986928098896712
+187,New Car Sales Associate,Sales and Business Development,60,67.97466667091892,7.974666670918921
+178,HR Manager,Human Resources,59,66.96596361975936,7.965963619759364
+17,Retail Sales Operations Associate,Sales and Business Development,60,67.96046457682715,7.96046457682715
+159,Retail Sales Operations Associate,Sales and Business Development,60,67.96046457682715,7.96046457682715
+138,Retail Sales Operations Associate,Sales and Business Development,60,67.96046457682715,7.96046457682715
+125,Mobile Application Developer,Information Technology,61,68.93081492158167,7.930814921581671
+138,Frontend Developer,Information Technology and Product Management,62,69.92864367510026,7.928643675100261
+138,Fullstack PHP Developer,Engineering and Information Technology,62,69.92864367510026,7.928643675100261
+66,DEVELOPER L4,Engineering and Information Technology,76,68.07159280258608,7.928407197413918
+171,Java Backend Developer,Engineering and Information Technology,60,67.92736073338273,7.927360733382727
+77,Frontend Developer,Engineering,60,67.92736073338273,7.927360733382727
+175,Frontend Developer,Engineering,60,67.92736073338273,7.927360733382727
+171,Frontend Developer,Engineering,60,67.92736073338273,7.927360733382727
+16,Microcontroller Programmer,Engineering and Information Technology,62,69.92707625785242,7.92707625785242
+183,IN- Associate_ JAVA DEVELOPER _AppTech_Advisory_Airoli,Engineering and Information Technology,63,70.92627432396594,7.9262743239659414
+17,Key Account Management | Corporate Business,Sales and Business Development,62,69.91287416376065,7.912874163760648
+19,Program Manager,Information Technology,65,72.8979941810635,7.8979941810634955
+183,AI Full Stack Engineer,Information Technology,63,70.89229659448415,7.892296594484151
+46,Flutter App Developer,Information Technology,61,68.88300534218334,7.883005342183338
+136,Mobile Application Developer,Information Technology,62,69.86777008712163,7.867770087121627
+183,Fullstack PHP Developer,Engineering and Information Technology,63,70.86686909392307,7.866869093923071
+153,React JS Developer,Engineering and Information Technology,63,70.86686909392307,7.866869093923071
+165,Mobile Game Developer | Remote,Engineering and Information Technology,59,66.86304956571551,7.863049565715514
+125,Associate Mobile Developer,Information Technology,77,69.15970740164505,7.840292598354949
+125,SDE 1,Information Technology,65,72.76122467670848,7.76122467670848
+70,Fullstack Developer (0-3 years),Engineering and Information Technology,80,72.24138745766633,7.758612542333665
+171,Full Stack Developer (Java / React),Engineering and Information Technology,60,67.74464958910409,7.744649589104085
+175,Data Analyst [Fixed Term Contract- 12 months],Sales,60,67.72719203316015,7.727192033160151
+94,Data Analyst – Microsoft Fabric/Pyspark,Information Technology,77,69.29337277832111,7.706627221678886
+175,Full-Stack Developer,Engineering and Information Technology,60,67.67594832466558,7.675948324665583
+83,"Staff Data Engineer – Display Marketing Team (Bangkok based, relocation provided)",Information Technology,62,69.67593554326022,7.675935543260223
+151,"Technical Product Manager, Observability Domain",Product Management and Marketing,79,71.38411924179766,7.615880758202337
+149,DevOps Engineer,Engineering and Information Technology,62,69.60414405417956,7.604144054179557
+79,Retail Sales Operations Associate,Sales and Business Development,60,67.5839399342013,7.583939934201297
+149,"Senior/Staff Machine Learning Engineer - Bidding (Bangkok based, relocation provided)",Engineering and Information Technology,58,65.57878106205881,7.578781062058809
+85,"Senior/Staff Data Platform Engineer - (Bangkok based, relocation provided)",Engineering and Information Technology,83,75.43123261356203,7.568767386437969
+31,"Senior/Staff Data Platform Engineer - (Bangkok based, relocation provided)",Engineering and Information Technology,74,66.4315101021326,7.568489897867394
+10,Full-Stack Developer,Engineering and Information Technology,66,73.55613890126614,7.556138901266138
+61,Senior Product Manager,Product Management,76,68.45977813405632,7.540221865943678
+129,Product Development Program Coordinator,Other,60,67.53928306252735,7.539283062527346
+171,"Web Developer(only W2, no third party)","Information Technology, Consulting, and Business Development",60,67.50836338655255,7.508363386552546
+57,Software Engineer,Engineering and Information Technology,77,69.49232388576385,7.507676114236148
+76,Machine Learning Engineer / Data Scientist,Engineering and Information Technology,73,65.52792713649701,7.472072863502987
+10,Front-End Developer (Angular),Engineering and Information Technology,66,73.46471857320175,7.4647185732017505
+136,Digital Marketing Manager,Advertising,61,68.45515878886155,7.455158788861553
+76,Full-Stack Developer,Engineering and Information Technology,62,69.45385227018606,7.4538522701860614
+76,Program Manager,Information Technology,69,76.43748666619601,7.437486666196008
+166,Full Stack Software Engineer,Other,71,63.602561820083785,7.3974381799162146
+149,Java API Developer,Engineering and Information Technology,81,73.61199012121237,7.388009878787628
+94,Program Manager,Information Technology,66,73.3134751568097,7.313475156809702
+10,Data Analyst (LAAD or APLD),Analyst,62,69.3133592170423,7.313359217042304
+129,Software Developer Engineer – SCG India,"Engineering, Information Technology, and Science",67,74.31215090176443,7.312150901764426
+76,"Staff Data Engineer – Display Marketing Team (Bangkok based, relocation provided)",Information Technology,75,67.69250335130592,7.307496648694084
+68,Android Developer,Other,61,68.30568041970619,7.305680419706192
+116,Android Software Engineer 2,Engineering and Information Technology,61,68.30568041970619,7.305680419706192
+56,Mobile Developer,Information Technology,64,71.30428548001585,7.304285480015849
+129,Senior Mobile App Engineer,Engineering and Information Technology,76,68.71464445380168,7.285355546198318
+149,"Technical Product Manager, LLM/ML Domain",Product Management and Marketing,71,63.732812532572446,7.267187467427554
+133,React JS Developer,Engineering and Information Technology,65,72.26095591715028,7.260955917150284
+129,Unit Manager - BFS Direct/Senior Unit Manager - BFS Direct,Management and Manufacturing,62,69.20815726535619,7.208157265356192
+159,Data Analyst (LAAD or APLD),Analyst,68,75.20160777179063,7.201607771790634
+17,Full Stack Developer,Engineering and Information Technology,78,70.80154432941914,7.198455670580856
+10,Mobile Software Engineer (Native iOS &amp; Android),Information Technology,64,71.19150461524951,7.191504615249514
+46,AI/ML Junior Developer,Engineering and Information Technology,62,69.18999269864825,7.189992698648254
+151,Full Stack Developer,Information Technology,64,71.18721849702287,7.187218497022869
+159,System Admin and DevOps Engineer,Information Technology,66,73.18200293075566,7.182002930755658
+116,Android Developer,Information Technology,61,68.17795760451263,7.177957604512628
+85,Python Backend Engineer (2-3 Years),Engineering and Information Technology,70,77.16789248249601,7.167892482496015
+70,"Staff Software Engineer (FinTech) - Back End (Bangkok based, Relocation provided)",Engineering and Information Technology,81,73.83229567611221,7.16770432388779
+159,Frontend Engineer - Javascript,Information Technology,63,70.16702443844332,7.16702443844332
+133,Returnship Opportunity - .Net / Angular (front end technologies) - Developer,Engineering and Information Technology,63,70.16702443844332,7.16702443844332
+175,Associate Mobile Developer,Information Technology,62,69.15970740164505,7.159707401645051
+151,Senior Product Manager,Product Management,74,66.84169844590977,7.1583015540902295
+187,Data Analyst (LAAD or APLD),Analyst,68,75.15323708395172,7.153237083951723
+94,Mobile Engineer (Android),Engineering and Information Technology,59,66.14644948002801,7.146449480028011
+136,Mobile Software Engineer (Native iOS &amp; Android),Information Technology,77,69.86777008712163,7.132229912878373
+175,LeanCore DevOps Engineer,Engineering and Information Technology,62,69.12033171206058,7.120331712060576
+76,Mobile Engineer (Android),Engineering and Information Technology,60,67.10011750017982,7.10011750017982
+85,Data Engineer,Information Technology,85,77.90395680528574,7.096043194714255
+183,Front-End Developer – SCG India,"Engineering, Information Technology, and Science",64,71.09109537333653,7.091095373336529
+85,"Software Developer, Realtime",Engineering and Information Technology,67,74.07964525287942,7.079645252879416
+133,DEVELOPER L4,Engineering and Information Technology,61,68.07159280258608,7.071592802586082
+175,Frontend Developer,Information Technology and Product Management,62,69.05604720826292,7.056047208262925
+16,Program Manager,Information Technology,67,74.04678453744741,7.046784537447408
+19,Cloud Engineer,Engineering and Information Technology,74,66.96149016976487,7.038509830235128
+149,DEVOPS ENGINEER,Engineering and Information Technology,66,73.03676436910655,7.03676436910655
+125,Mobile Game Developer | Remote,Engineering and Information Technology,60,67.03290191319175,7.0329019131917505
+149,Flutter App Developer,Information Technology,62,69.02574789428556,7.0257478942855585
+83,Platform Engineer-Devops,Engineering and Information Technology,68,75.02157747971908,7.021577479719085
+79,Android developer,Engineering and Information Technology,62,69.01755980188979,7.017559801889789
+56,Senior Sales Manager,Sales and Business Development,61,67.98692809889671,6.986928098896712
+125,Android / IOS Application Developer,Engineering and Information Technology,76,69.02574789428556,6.9742521057144415
+116,Cloud Engineer,Information Technology,64,70.96363867991944,6.963638679919441
+159,DEVELOPER L4,Engineering and Information Technology,63,69.9581532596992,6.958153259699202
+126,移动端开发工程师（iOS &amp; Android）,Information Technology,76,69.05604720826292,6.943952791737075
+77,"Sales Account Manager - Automotive, Pune (West India)",Sales and Business Development,59,65.93839739171898,6.938397391718979
+175,Web Developer,Information Technology,61,67.92736073338273,6.927360733382727
+175,AI Full Stack Engineer,Information Technology,62,68.92504513466656,6.925045134666561
+125,ReactJs Developer,Information Technology,62,68.92504513466656,6.925045134666561
+159,SDE 1 - Android,Information Technology and Engineering,63,69.91287416376065,6.912874163760648
+159,Cloud Engineer - Azure Administrator (m/f/d),Engineering and Information Technology,63,69.91287416376065,6.912874163760648
+138,Associate Software Engineer,Engineering and Information Technology,63,69.90855796238185,6.908557962381849
+159,Android developer,Engineering and Information Technology,61,67.90439806140769,6.90439806140769
+66,Marketing - Sales Executive,Sales and Business Development,61,67.90439806140769,6.90439806140769
+19,"Lead Software Engineer, Back End - L5 (Bangkok based - Relocation provided)",Engineering and Information Technology,83,76.09812475816396,6.901875241836038
+138,Cloud Engineer,Information Technology,63,69.89070111910254,6.890701119102545
+178,DevOps Engineer,Engineering and Information Technology,62,68.88098479872684,6.880984798726843
+79,Data Analyst,Information Technology,77,70.12256357955319,6.877436420446813
+133,Flutter App Developer,Information Technology,63,69.86777008712163,6.867770087121627
+56,Data Analyst,Information Technology,60,66.83449826682802,6.834498266828021
+94,HR Manager &amp; Lead HR Business Partner,Human Resources,59,65.81470498242336,6.814704982423365
+187,Senior Manager Talent Acquisition,Human Resources and Management,60,66.7836200807712,6.7836200807712
+183,Returnship Opportunity - .Net / Angular (front end technologies) - Developer,Engineering and Information Technology,63,69.77823836783968,6.778238367839677
+178,Front-End Developer (Angular),Engineering and Information Technology,63,69.77823836783968,6.778238367839677
+166,Full Stack Engineer,Engineering and Information Technology,63,69.77748606279835,6.777486062798346
+151,Python+Vue Developer,Engineering and Information Technology,76,69.2631313824107,6.736868617589295
+166,Java Developer,Information Technology,75,68.27379360912948,6.726206390870516
+19,System Admin and DevOps Engineer,Information Technology,69,75.72261824704809,6.722618247048089
+159,Assistant Manager- Sales- Pune,Sales and Business Development,62,68.71564298778411,6.715642987784108
+19,Full Stack Engineer,Engineering,80,73.30069226392887,6.699307736071134
+171,Software Developer,Engineering and Information Technology,63,69.69907702688344,6.699077026883444
+159,Frontend Developers,Engineering and Information Technology,63,69.6946958893415,6.694695889341503
+77,Frontend Developer / Vue.JS Developer,Engineering and Information Technology,63,69.6924709403499,6.6924709403499065
+171,MERN Stack Developer,Engineering and Information Technology,63,69.66704343978883,6.667043439788827
+125,Intermediate Applications Developer - Full Stack Dot Net,Engineering and Information Technology,63,69.66704343978883,6.667043439788827
+125,Java Developer,Engineering and Information Technology,63,69.66704343978883,6.667043439788827
+175,Zimetrics - Java AWS Developer,Information Technology,63,69.66704343978883,6.667043439788827
+57,Full Stack Web Developer,Engineering,72,78.66519896833296,6.665198968332959
+183,UI Angular Developer [DNA],Engineering and Information Technology,63,69.66293189116962,6.66293189116962
+85,Data Analytics Trainee,Information Technology,78,71.34188099706512,6.658119002934882
+67,"Software Engineer, Full-Stack",Engineering and Information Technology,84,77.35114727741635,6.648852722583655
+61,React Developer,Engineering,84,77.35600507430813,6.643994925691871
+187,"Lead Software Engineer, Back End - L5 (Bangkok based - Relocation provided)",Engineering and Information Technology,64,70.62373616858318,6.623736168583179
+125,Data Engineer,Information Technology,60,66.60354847454012,6.603548474540119
+94,Data Analyst,Information Technology,73,66.4027500148506,6.5972499851494035
+96,Data analyst - Associate 2,Information Technology,74,67.40335105991352,6.596648940086482
+83,Data Analyst – Microsoft Fabric/Pyspark,Information Technology,81,74.41025366361669,6.589746336383314
+116,Backend Developer (Golang),Information Technology,80,73.42379030053793,6.576209699462069
+57,Java Backend Developer (Airlines Domain),Information Technology,67,73.57594692846274,6.575946928462741
+96,Data Engineer,Information Technology,78,71.44704416417224,6.55295583582776
+175,Senior App Engg - Backend Engineer,Information Technology,58,64.55217291725472,6.5521729172547225
+159,"Data Engineer (PySpark, Database, Python)",Information Technology,67,73.54864316971447,6.548643169714467
+116,DevOps Engineer - Remote Work | REF#284447,Information Technology,73,66.45412138930205,6.5458786106979545
+70,ZSM - Pune,Other,72,65.46024501055992,6.539754989440084
+79,Product Development Program Coordinator,Production and Engineering,61,67.53928306252735,6.539283062527346
+151,Program Manager,Project Management and Information Technology,76,69.47338755663976,6.526612443360236
+76,Junior Site Reliability Engineer,Other,63,69.524088093157,6.524088093157005
+183,Zimetrics - Java AWS Developer,Information Technology,63,69.5197718917782,6.5197718917782055
+105,Lead Software Engineer - Back End (FinTech) (Bangkok based - Relocation provided),Engineering and Information Technology,76,69.48556387604837,6.514436123951626
+105,"Data Engineer (PySpark, Database, Python)",Information Technology,68,74.48561443129773,6.4856144312977335
+129,"Staff Software Engineer (FinTech) - Back End (Bangkok based, Relocation provided)",Engineering and Information Technology,60,66.48387401256603,6.483874012566034
+178,Senior Manager – Service Delivery,Project Management and Customer Service,63,69.47338755663976,6.473387556639764
+77,Machine Learning Engineer / Data Scientist,Engineering and Information Technology,72,65.52792713649701,6.472072863502987
+96,Data Analyst – SQL/Power BI,Information Technology,80,73.54033525792592,6.459664742074082
+133,Unit Manager - BFS Direct/Senior Unit Manager - BFS Direct,Management and Manufacturing,62,68.45515878886155,6.455158788861553
+133,Unit Manager - BFS Direct/Senior Unit Manager - BFS Direct,Management and Manufacturing,62,68.45515878886155,6.455158788861553
+116,Data analyst - Associate 2,Information Technology,61,67.40335105991352,6.403351059913518
+68,"Merchandiser - Harrison, OH",Marketing and Sales,61,67.34755242680512,6.347552426805123
+175,FRONT END DEVELOPER,Engineering and Information Technology,76,69.66704343978883,6.332956560211173
+178,Frontend Developers,Engineering and Information Technology,63,69.32813276614922,6.328132766149224
+126,Area Sales Manager - Home Loan,Sales,59,65.32614006281156,6.326140062811561
+61,Software Development Engineer II,Information Technology,82,75.68773607797466,6.312263922025338
+183,"Full-Stack Developer, AI Applications",Engineering and Information Technology,64,70.30857025057787,6.308570250577873
+138,Frontend Developers,Engineering and Information Technology,76,69.6946958893415,6.305304110658497
+94,DEVELOPER L4,Engineering and Information Technology,61,67.2988674031937,6.298867403193697
+171,DEVELOPER L4,Engineering and Information Technology,66,72.29036171525786,6.290361715257859
+171,DEVELOPER L4,Engineering and Information Technology,66,72.29036171525786,6.290361715257859
+126,"Senior/Staff Data Platform Engineer - (Bangkok based, relocation provided)",Engineering and Information Technology,58,64.28700030330674,6.2870003033067405
+105,"Technical Product Manager, Private Cloud Domain",Product Management and Marketing,72,65.71637621659768,6.283623783402319
+10,Front -End Developer,Engineering and Information Technology,65,71.25237820322815,6.252378203228147
+10,Software Engineer - Development,Engineering and Information Technology,81,74.78721698070379,6.212783019296211
+79,Android Developer,Other,65,71.19150461524951,6.191504615249514
+16,Backend Developer - PHP &amp; Laravel,Engineering and Information Technology,67,73.19073778496104,6.190737784961044
+94,Senior Cost Manager,Finance and Sales,60,66.14644948002801,6.146449480028011
+83,"Senior/Staff Machine Learning Engineer - Bidding (Bangkok based, relocation provided)",Engineering and Information Technology,80,73.86006982142473,6.13993017857527
+133,Junior Full Stack Engineer,Engineering,65,71.12746567504189,6.12746567504189
+125,DevOps Engineer,Engineering and Information Technology,63,69.12033171206058,6.120331712060576
+171,DevOps Engineer (GCP),Engineering and Information Technology,63,69.12033171206058,6.120331712060576
+126,Program Manager,Project Management and Information Technology,61,67.10011750017982,6.10011750017982
+126,Mobile Game Developer | Remote,Engineering and Information Technology,61,67.10011750017982,6.10011750017982
+126,ReactJs Developer,Information Technology,63,69.081474708824,6.081474708824004
+126,PHP Backend Developer,Information Technology,63,69.05604720826292,6.056047208262925
+126,React JS Developer,Engineering and Information Technology,63,69.05604720826292,6.056047208262925
+126,Frontend Developer,Engineering and Information Technology,63,69.05604720826292,6.056047208262925
+17,Devops Engineer (AWS),Engineering and Information Technology,76,82.04846223431979,6.048462234319786
+126,DevOps Engineer - Remote Work | REF#284447,Information Technology,65,71.0342076392165,6.034207639216504
+125,Mobile Engineer (Android),Engineering and Information Technology,61,67.03290191319175,6.0329019131917505
+77,Adobe Campaign Classic Developer,Engineering and Information Technology,60,66.02689799679034,6.026897996790339
+31,Data Engineer,Information Technology,65,71.0221497186909,6.022149718690898
+10,Full Stack Development Lead,Information Technology,73,66.97852012875465,6.021479871245347
+126,Mobile App Developer,Engineering and Information Technology,73,66.9882450415178,6.0117549584822
+153,Program Manager,Information Technology,81,74.99359239617536,6.006407603824641
+83,Human Resources Manager,Human Resources and Manufacturing,61,67.00144176490416,6.001441764904158
+10,DEVELOPER L4,Engineering and Information Technology,65,70.9950140105756,5.995014010575602
+136,Java Software Engineer,Information Technology and Consulting,64,69.99463650260357,5.994636502603569
+126,"Program Manager/Senior Member, Program Management (GAI Tech)",Management,61,66.9882450415178,5.9882450415178
+83,Branch Manager - Pune,Sales and Business Development,61,66.98570111181405,5.985701111814052
+16,Senior Sales Manager - Mortgage,Finance and Sales,62,67.97466667091892,5.974666670918921
+171,Cybersecurity Specialist,Engineering and Information Technology,63,68.96908418017618,5.969084180176182
+171,Java Developer,Engineering and Information Technology,62,67.9527882339438,5.9527882339438065
+153,FULL STAK DEVELOPER,Engineering and Information Technology,65,70.93537517177738,5.93537517177738
+136,ReactJs Developer,Information Technology,64,69.92864367510026,5.928643675100261
+138,Full Stack Developer MERN Stack,Engineering and Information Technology,64,69.92864367510026,5.928643675100261
+126,Java Developer,Other,62,67.92736073338273,5.927360733382727
+17,Software Architect/Principal Engineer (Fullstack/Backend),Information Technology and Engineering,82,76.07432534227529,5.925674657724713
+16,Backend Engineer,Other,82,76.0767628133222,5.923237186677795
+125,Mobile App Developer,Engineering and Information Technology,73,67.08317801422169,5.916821985778313
+175,Performance Marketing Manager,Marketing and Sales,62,67.88826491808624,5.888264918086236
+116,Data Analyst,Information Technology,67,72.88282171368398,5.882821713683981
+136,"Software Engineer, Mobile (Android)",Engineering,64,69.86777008712163,5.867770087121627
+125,Senior Mobile App Engineer,Engineering and Information Technology,71,65.13419129304363,5.865808706956372
+175,Data Analyst (LAAD or APLD),Analyst,62,67.83958256180797,5.839582561807973
+125,GRM Data Analyst,Finance,62,67.83958256180797,5.839582561807973
+183,ReactJS Developer,Engineering and Information Technology,65,70.83262889727506,5.8326288972750575
+178,Desk Flow Manager,Other,77,71.19150461524951,5.808495384750486
+175,React.js Developer,Engineering and Information Technology,63,68.80463479954578,5.804634799545781
+94,Android Developer,Other,63,68.79846154619904,5.798461546199036
+183,Program Manager,Project Management and Information Technology,75,69.20815726535619,5.791842734643808
+94,Data Engineer,Information Technology,83,77.20924419330359,5.79075580669641
+79,Data Engineer,Information Technology,79,73.23921784642395,5.760782153576045
+149,Fullstack Javascript Engineer (React + Node) - Remote Work | REF#283290,Information Technology,66,71.75075897317411,5.750758973174115
+83,Data Analyst (LAAD or APLD),Analyst,69,74.7257711858807,5.725771185880703
+159,Human Resources Manager,Human Resources and Manufacturing,63,68.69368920579042,5.69368920579042
+129,Java Back-end Developer,Engineering and Information Technology,64,69.6883593917307,5.6883593917307
+171,React Developer,Engineering,62,67.68263088893548,5.682630888935478
+125,Full Stack Developer,Engineering and Information Technology,62,67.66399589522385,5.663995895223849
+136,Full Stack Engineer - Java and React JS,Engineering and Information Technology,75,69.33962328724223,5.660376712757767
+79,Cloud Engineer,Information Technology,69,74.66021968937316,5.660219689373164
+77,DevOps Engineer,Engineering and Information Technology,66,71.6424531551684,5.642453155168397
+151,"Technical Product Manager, LLM/ML Domain",Product Management and Marketing,72,66.36234347550639,5.637656524493607
+83,"Back End Staff Software Engineer (Bangkok based, Relocation provided)",Engineering and Information Technology,65,70.62009993615354,5.620099936153537
+46,Founding Engineer,Engineering and Information Technology,79,73.39196603937164,5.608033960628362
+159,Frontend Developer – Power Apps,Engineering and Information Technology,63,68.60039974804626,5.600399748046257
+77,Web Developer (Remote),Engineering and Information Technology,65,70.58856872202237,5.588568722022373
+153,Retail Sales Operations Associate,Sales and Business Development,62,67.5839399342013,5.583939934201297
+79,React.js Developer,Engineering and Information Technology,68,73.56052799318941,5.56052799318941
+96,Marketing - Sales Executive,Sales and Business Development,61,66.54654226556808,5.546542265568078
+57,"Staff Data Engineer – Display Marketing Team (Bangkok based, relocation provided)",Information Technology,72,66.48387401256603,5.516125987433966
+166,Program Manager,Information Technology,70,75.49261351696947,5.49261351696947
+151,MERN Stack Developer,Engineering and Information Technology,75,69.5197718917782,5.4802281082217945
+153,Senior Product Manager,Product Management,70,64.53013757926223,5.469862420737769
+57,Product Development Program Coordinator,Production and Engineering,73,67.53928306252735,5.460716937472654
+136,Sr. Technologist - Smart Manufacturing (81172863),Information Technology,63,68.45977813405632,5.459778134056322
+46,"Back End Staff Software Engineer (Bangkok based, Relocation provided)",Engineering and Information Technology,66,71.45677863407504,5.456778634075036
+68,Merchandising Representative,Sales,61,66.45412138930205,5.4541213893020455
+17,"Staff Software Engineer (FinTech) - Back End (Bangkok based, Relocation provided)",Engineering and Information Technology,72,77.42899184770079,5.428991847700786
+10,Software (Mobile) Engineer,Information Technology,64,69.42873068496581,5.428730684965814
+77,Android developer,Engineering and Information Technology,61,66.42064458428433,5.420644584284332
+10,Data Analyst,"Analyst, Business Development, and Consulting",64,69.40706943026143,5.40706943026143
+166,Retail Sales Operations Associate,Sales and Business Development,61,66.4027500148506,5.4027500148505965
+138,Manager of HR Operations &amp; Compliance,Human Resources,60,65.39302942357185,5.393029423571846
+76,Data Analyst (LAAD or APLD),Analyst,79,73.6186758534728,5.381324146527206
+68,Zimetrics - Java AWS Developer,Information Technology,68,73.34847974895811,5.348479748958113
+171,HR Generalist,Human Resources,60,65.32614006281156,5.326140062811561
+77,Data Engineer,Information Technology,67,72.30911179922397,5.30911179922397
+57,Python Gen AI developer - Vice President - Software Engineering,Engineering and Information Technology,71,76.29167516493705,5.291675164937047
+69,"Assistant Mgr, Sales",Sales,61,66.27331251046247,5.273312510462475
+183,Full Stack Engineer,Engineering,66,71.25121887657471,5.251218876574711
+149,Performance Marketing Manager,Marketing and Sales,69,74.24188674777713,5.24188674777713
+96,Angular Developer,Engineering and Information Technology,63,68.23883119249126,5.238831192491261
+183,Mobile Game Developer | Remote,Engineering and Information Technology,64,69.20815726535619,5.208157265356192
+138,Backend Developer (Golang),Information Technology,63,68.19221838617794,5.192218386177942
+159,Backend Engineer,Information Technology,63,68.19221838617794,5.192218386177942
+175,MAUI Developer,Engineering and Information Technology,66,71.18147918722713,5.181479187227126
+129,Java Software Engineer,Engineering,74,68.85473321673477,5.145266783265228
+17,Full Stack Developer,Engineering and Information Technology,80,74.87020426507806,5.129795734921942
+136,Principal Data Engineer – MDM &amp; Governance,Information Technology,63,68.10370360223122,5.103703602231221
+76,Unit Manager - BFS Direct/Senior Unit Manager - BFS Direct,Management and Manufacturing,62,67.10011750017982,5.10011750017982
+94,"Lead Software Engineer, Back End - L5 (Bangkok based - Relocation provided)",Engineering and Information Technology,71,76.09812475816396,5.098124758163962
+125,"Program Manager/Senior Member, Program Management (GAI Tech)",Management,62,67.08317801422169,5.083178014221687
+178,Contingent Labor Manager,Other,62,67.08285037445694,5.082850374456939
+126,.NET Full Stack Developer,Engineering and Information Technology,60,65.07670298780533,5.076702987805334
+129,Android Developer,Information Technology,76,70.92627432396594,5.0737256760340586
+153,Assistant Manager - India Prime,Other,62,67.06089659246325,5.060896592463251
+175,Frontend Engineer,Engineering,64,69.05604720826292,5.056047208262925
+125,Frontend Engineer,Engineering,64,69.05604720826292,5.056047208262925
+77,Frontend Developer,Information Technology and Product Management,64,69.05604720826292,5.056047208262925
+77,Frontend Engineer,Engineering,64,69.05604720826292,5.056047208262925
+83,Assistant Manager- Sales- Pune,Sales and Business Development,62,67.05111293261366,5.051112932613663
+69,Full-stack Developer,Engineering and Information Technology,74,68.94993249978748,5.050067500212521
+183,Data Engineer,Information Technology,64,69.04113637935886,5.041136379358861
+125,Unit Manager - BFS Direct/Senior Unit Manager - BFS Direct,Management and Manufacturing,62,67.03290191319175,5.0329019131917505
+171,web3后台交易系统开发,Information Technology,62,67.03290191319175,5.0329019131917505
+77,Cybersecurity Specialist,Engineering and Information Technology,74,68.96908418017618,5.030915819823818
+16,Java Software Engineer,Information Technology,75,69.98479990545889,5.015200094541115
+61,DevOps Engineer (GCP),Engineering and Information Technology,70,75.00737538562731,5.007375385627313
+183,React Js Developer,Engineering and Information Technology,66,70.98714791194458,4.987147911944575
+56,Frontend Developer,Information Technology and Product Management,84,79.0153692550141,4.984630744985907
+19,Backend Engineer,Other,80,75.01617227512786,4.9838277248721425
+67,Lead Software Engineer - Back End (FinTech) (Bangkok based - Relocation provided),Engineering and Information Technology,85,80.03083699210043,4.969163007899567
+61,DEVELOPER L4,Engineering and Information Technology,65,69.9581532596992,4.958153259699202
+136,AVP CRM Management,Business Development and Sales,65,69.95259700789147,4.95259700789147
+83,Area Manager - Retail EMI Business - Payments/Senior Area Manager - Retail EMI Business - Payments,Sales and Business Development,72,67.05319682999507,4.946803170004927
+171,Python Data Modeller,Information Technology,64,68.93081492158167,4.930814921581671
+125,Android Developer,Engineering and Information Technology,64,68.93081492158167,4.930814921581671
+46,Manager 2 - Ad Operations,Sales and Marketing,63,67.9283513177611,4.9283513177610985
+171,Software Development Engineer II,Information Technology,64,68.92504513466656,4.925045134666561
+83,"Junior Software Developer in Test, IS&amp;T",Engineering and Information Technology,65,69.92276005647362,4.922760056473621
+17,Product Development Program Coordinator,Other,63,67.9158077051532,4.915807705153199
+79,Technical Support and DevOps Engineer,Information Technology,72,76.91314365740725,4.913143657407247
+159,DevOps Engineer,Engineering and Information Technology,65,69.91287416376065,4.912874163760648
+133,DevOps Engineer,Engineering and Information Technology,65,69.91287416376065,4.912874163760648
+187,.NET Full Stack Developer,Engineering and Information Technology,64,68.90029381223982,4.900293812239823
+138,.NET Full Stack Developer,Engineering and Information Technology,64,68.88735746577481,4.887357465774812
+159,Senior Product Manager,Product Management,74,69.1134478381129,4.886552161887096
+183,Frontend Engineer,Engineering,66,70.86686909392307,4.866869093923071
+16,Full Stack Engineer,Consulting,76,71.1440963709415,4.855903629058503
+16,Node JS Developer,Engineering and Information Technology,82,77.15905009441943,4.8409499055805725
+133,"Technical Product Manager, LLM/ML Domain",Product Management and Marketing,64,68.83443694249691,4.834436942496907
+166,Android Developer,Information Technology,63,67.8252954077381,4.825295407738096
+94,Android Developer,Engineering and Information Technology,63,67.8252954077381,4.825295407738096
+136,Full Stack Engineer,Engineering,64,68.82039984960623,4.820399849606233
+183,Software Engineer - Backend,Engineering and Information Technology,65,69.77823836783968,4.778238367839677
+116,Angular Developer,Engineering and Information Technology,73,68.23883119249126,4.761168807508739
+70,Full Stack Engineer,Engineering,78,73.30069226392887,4.699307736071134
+31,Data Analyst (LAAD or APLD),Analyst,74,69.3133592170423,4.686640782957696
+175,Retail Sales Operations Associate,Sales and Business Development,63,67.66399589522385,4.663995895223849
+77,Front End Developer,Engineering and Information Technology,63,67.66399589522385,4.663995895223849
+125,Product Specialist,Sales and Business Development,63,67.66399589522385,4.663995895223849
+171,Front End Developer,Engineering and Information Technology,63,67.66399589522385,4.663995895223849
+149,Program Manager,Information Technology,79,74.34322689042007,4.65677310957993
+16,Data Analyst,"Analyst, Business Development, and Consulting",76,71.35950313672951,4.640496863270485
+105,Software Development Engineer in Test,Engineering and Information Technology,76,71.36469280684575,4.635307193154247
+175,DevOps Engineer,Engineering and Information Technology,65,69.60414405417956,4.604144054179557
+31,Retail Sales Operations Associate,Sales and Business Development,63,67.5839399342013,4.583939934201297
+129,"Merchandiser - Harrison, OH",Marketing and Sales,63,67.5839399342013,4.583939934201297
+85,ZSM - Pune,Other,70,65.41845692413293,4.581543075867074
+149,Senior App Engg - Backend Engineer,Information Technology,61,65.57878106205881,4.578781062058809
+125,Data Engineer,Information Technology,64,68.54515210123493,4.545152101234933
+46,"Lead Software Engineer, Back End - L5 (Bangkok based - Relocation provided)",Engineering and Information Technology,76,71.45677863407504,4.543221365924964
+10,Data &amp; Analytics Engineer,Information Technology,74,69.46279624479988,4.5372037552001245
+171,Lead Software Engineer - Back End (FinTech) (Bangkok based - Relocation provided),Engineering and Information Technology,61,65.53530415143483,4.535304151434829
+79,Human Resources Manager,Human Resources and Manufacturing,62,66.53123801322067,4.531238013220673
+79,DevOps Engineer,Engineering and Information Technology,71,75.52545290945118,4.525452909451175
+151,Zimetrics - Java AWS Developer,Information Technology,65,69.5197718917782,4.5197718917782055
+85,Innovation Software Engineer,Engineering and Information Technology,69,73.4945555246196,4.494555524619599
+129,"Staff Data Engineer – Display Marketing Team (Bangkok based, relocation provided)",Information Technology,62,66.48387401256603,4.483874012566034
+116,"Senior/Staff Data Platform Engineer - (Bangkok based, relocation provided)",Engineering and Information Technology,71,75.47761901224352,4.477619012243522
+10,Junior Site Reliability Engineer,Other,74,69.524088093157,4.475911906842995
+166,Adobe Campaign Classic Developer,Engineering and Information Technology,76,71.52599142137282,4.474008578627178
+96,"Technical Product Manager, Private Cloud Domain",Product Management and Marketing,73,68.53527518955276,4.464724810447237
+17,Senior Product Manager,Product Management,64,68.45977813405632,4.459778134056322
+126,Software Developer,Engineering and Information Technology,65,69.45687250616893,4.456872506168935
+136,Unit Manager - BFS Direct/Senior Unit Manager - BFS Direct,Management and Manufacturing,64,68.45515878886155,4.455158788861553
+133,Mobile Engineer (Android),Engineering and Information Technology,64,68.45515878886155,4.455158788861553
+187,Senior Manager – Service Delivery,Project Management and Customer Service,64,68.44532219171687,4.445322191716869
+94,Software Developer,Engineering and Information Technology,68,72.44430501705531,4.4443050170553136
+171,Senior Director Clinical Data Management,Information Technology,61,65.44327245715297,4.443272457152972
+187,Senior Human Resources Business Partner,Human Resources,63,67.42390594346506,4.4239059434650585
+165,"Merchandiser - Harrison, OH",Marketing and Sales,63,67.42005162267075,4.420051622670755
+136,HR Manager,Human Resources,63,67.40970384937329,4.409703849373287
+133,Platform Engineer-Devops,Engineering and Information Technology,65,69.33962328724223,4.339623287242233
+165,Full Stack Developer (.Net),Engineering and Information Technology,65,69.33728398548391,4.337283985483907
+79,Software Development Engineer II,Information Technology,81,76.66599800724833,4.334001992751666
+126,Lead - Client Solutions,"Consulting, Information Technology, and Sales",59,63.322110198649135,4.322110198649135
+17,"Lead Software Engineer, Back End - L5 (Bangkok based - Relocation provided)",Engineering and Information Technology,79,74.68306834329213,4.316931656707865
+166,DEVOPS ENGINEER - CLOUD &amp; CI/CD - VOIS,Engineering and Information Technology,68,72.31427075338972,4.314270753389721
+77,DEVELOPER L4,Engineering and Information Technology,68,72.29036171525786,4.290361715257859
+67,Senior Product Manager,Product Management,65,69.27722079459848,4.2772207945984775
+70,"Technical Product Manager, Observability Domain",Product Management and Marketing,73,68.72896109571079,4.271038904289213
+85,Principal Data Engineer – MDM &amp; Governance,Information Technology,81,76.73921319582065,4.260786804179347
+138,Senior Research Scientist - Polyester,Research,61,65.25807953396398,4.258079533963979
+149,Principal Backend Engineer - Datacenter,Engineering and Information Technology,68,63.74196110680513,4.258038893194872
+10,PHP Backend Developer,Information Technology,67,71.25237820322815,4.252378203228147
+79,"Technical Product Manager, Observability Domain",Product Management and Marketing,62,66.24879895785396,4.248798957853964
+69,Web Developer,Engineering and Information Technology,78,73.75288235010336,4.247117649896637
+133,Lead- Rental,Sales and Business Development,65,69.24444993324428,4.244449933244283
+187,Principal Backend Engineer - Datacenter,Engineering and Information Technology,64,68.22443147752578,4.224431477525783
+66,移动端开发工程师（iOS &amp; Android）,Information Technology,69,73.20057438210573,4.200574382105728
+138,Sales Account Manager,"Advertising, Business Development, and Sales",65,69.19979306157033,4.1997930615703325
+187,"Sales Account Manager - Automotive, Pune (West India)",Sales and Business Development,65,69.19607924540537,4.196079245405372
+171,Growth Consultant,Marketing and Sales,67,71.18147918722713,4.181479187227126
+151,Principal Data Engineer – MDM &amp; Governance,Information Technology,64,68.1752178385978,4.175217838597803
+133,Returnship Opportunity - .Net / Angular (front end technologies) - Developer,Engineering and Information Technology,66,70.16702443844332,4.16702443844332
+136,"Applications Developer .Net, SQL &amp; Angular",Engineering and Information Technology,66,70.16702443844332,4.16702443844332
+17,Android / IOS Application Developer,Engineering and Information Technology,74,69.86777008712163,4.132229912878373
+133,Android / IOS Application Developer,Engineering and Information Technology,74,69.86777008712163,4.132229912878373
+83,Program Manager,Information Technology,73,77.1301828555506,4.130182855550601
+83,Data &amp; Analytics Engineer,Information Technology,74,78.11075962155002,4.110759621550017
+126,Unit Manager - BFS Direct/Senior Unit Manager - BFS Direct,Management and Manufacturing,63,67.10011750017982,4.10011750017982
+175,"Program Manager/Senior Member, Program Management (GAI Tech)",Management,63,67.08317801422169,4.083178014221687
+171,Urgent Hiring for Digital Marketing Executive/Location-Mumbai/WFO/Salary-Upto 4lpa/Need 2+yrs of exp into Digital Marketing/Need Immediate joiners,"Advertising, Marketing, and Strategy/Planning",63,67.08317801422169,4.083178014221687
+171,.NET Full Stack Developer,Engineering and Information Technology,61,65.07670298780533,4.076702987805334
+125,Net Developer angular,Engineering and Information Technology,61,65.07295453849733,4.072954538497328
+166,Materials Manager,"Sales, General Business, and Education",62,66.07235648847158,4.072356488471584
+116,Java Back-end Developer,Engineering and Information Technology,63,67.05614775575587,4.056147755755873
+125,Endpoint Engineer - Modern Endpoint &amp; Mobility,Engineering and Information Technology,63,67.05173856631643,4.0517385663164305
+85,Machine Learning Engineer / Data Scientist,Engineering and Information Technology,83,78.95318968829761,4.046810311702387
+17,Cloud Engineer,Engineering and Information Technology,72,67.96046457682715,4.03953542317285
+151,Frontend Developer - React.js,Information Technology and Engineering,73,68.97306016404995,4.026939835950046
+166,"Technical Product Manager, Private Cloud Domain",Product Management and Marketing,78,73.97783690742322,4.0221630925767755
+166,"Technical Product Manager, Observability Domain",Product Management and Marketing,78,73.97783690742322,4.0221630925767755
+67,Full Stack Developer MERN Stack,Engineering and Information Technology,81,76.97818199771454,4.021818002285457
+126,Software (Mobile) Engineer,Information Technology,71,66.9882450415178,4.0117549584822
+83,Retail Coverage Merchandiser - Grocery,Marketing and Sales,63,66.98570111181405,3.985701111814052
+16,DEVELOPER L4,Engineering and Information Technology,66,69.97235535379097,3.9723553537909737
+68,UI Angular Developer [DNA],Engineering and Information Technology,79,75.03032664911646,3.9696733508835393
+10,HR Manager &amp; Lead HR Business Partner,Human Resources,59,62.94971749318241,3.949717493182412
+171,"Applications Developer .Net, SQL &amp; Angular",Engineering and Information Technology,66,69.9255099158503,3.9255099158502986
+175,Frontend Engineer,Information Technology and Engineering,66,69.9255099158503,3.9255099158502986
+178,Senior Engineer / Assistant Manager - Sales,Sales and Business Development,65,68.9226268291859,3.9226268291859014
+77,"Associate Specialist, Data Analytics",Information Technology,72,75.91846829497634,3.9184682949763356
+136,Android Developer,Engineering and Information Technology,64,67.90439806140769,3.90439806140769
+133,Android developer,Engineering and Information Technology,64,67.90439806140769,3.90439806140769
+16,Android developer,Engineering and Information Technology,64,67.894561464263,3.894561464263006
+138,Software Developer,Engineering and Information Technology,66,69.89070111910254,3.8907011191025447
+153,Key Account Manager,"Sales, Marketing, and Business Development",63,66.88398403637903,3.883984036379033
+94,Key Account Manager,Sales and Business Development,64,67.87076900330057,3.870769003300566
+96,Program Manager,Project Management and Information Technology,63,66.86304956571551,3.8630495657155137
+171,"Software Engineer, Full-Stack",Engineering and Information Technology,64,67.86036066311169,3.860360663111692
+129,UI Angular Developer [DNA],Engineering and Information Technology,81,77.15421216651829,3.845787833481708
+129,UI Angular Developer [DNA],Engineering and Information Technology,81,77.15421216651829,3.845787833481708
+77,GRM Data Analyst,Finance,72,75.84199315760749,3.84199315760749
+79,Android Developer,Engineering and Information Technology,75,71.19150461524951,3.8084953847504863
+151,IN- Associate_ JAVA DEVELOPER _AppTech_Advisory_Airoli,Engineering and Information Technology,75,71.19150461524951,3.8084953847504863
+136,Sales Account Manager,"Advertising, Business Development, and Sales",73,69.19979306157033,3.8002069384296675
+159,"Associate Specialist, Data Analytics",Information Technology,72,75.78676196779423,3.7867619677942344
+19,Urgent Hiring for Digital Marketing Executive/Location-Mumbai/WFO/Salary-Upto 4lpa/Need 2+yrs of exp into Digital Marketing/Need Immediate joiners,"Advertising, Marketing, and Strategy/Planning",63,66.77834778512137,3.778347785121369
+153,Software Engineer,Engineering and Information Technology,66,69.77823836783968,3.778238367839677
+69,Frontend Developer / Vue.JS Developer,Engineering and Information Technology,66,69.77748606279835,3.7774860627983458
+153,Android developer,Engineering and Information Technology,65,68.75232951060622,3.7523295106062164
+183,Account Manager - Periodic Risk Review,"Customer Service, Other, and General Business",65,68.75232951060622,3.7523295106062164
+129,Marketing - Sales Executive,Sales and Business Development,65,68.75232951060622,3.7523295106062164
+19,Java Developer,Engineering and Information Technology,73,69.26315084882734,3.736849151172663
+126,"Assistant Mgr, Sales",Sales,59,62.73473926913772,3.7347392691377195
+125,React Developer,Engineering and Information Technology,66,69.6924709403499,3.6924709403499065
+149,"Software Engineer, Commerce Frontend",Engineering and Information Technology,66,69.6924709403499,3.6924709403499065
+171,"Software Engineer (Python, AWS)",Engineering and Information Technology,66,69.6924709403499,3.6924709403499065
+77,Software Developer,Engineering and Information Technology,66,69.6924709403499,3.6924709403499065
+165,Devops Engineer (AWS),Engineering and Information Technology,66,69.68614076280117,3.6861407628011733
+57,Senior Manager Talent Acquisition,Human Resources and Management,59,62.684487201898854,3.684487201898854
+96,Principal Data Engineer – MDM &amp; Governance,Information Technology,76,79.68158018611551,3.681580186115511
+138,"Lead Software Engineer, Back End - L5 (Bangkok based - Relocation provided)",Engineering and Information Technology,67,70.67210685642209,3.67210685642209
+138,Python Backend Engineer (2-3 Years),Engineering and Information Technology,64,67.66767089517155,3.667670895171554
+149,Zimetrics - Java AWS Developer,Information Technology,66,69.66704343978883,3.667043439788827
+138,Director/Architect GenAI,"Design, Art/Creative, and Information Technology",63,66.66516572728072,3.6651657272807228
+149,Retail Sales Operations Associate,Sales and Business Development,64,67.66399589522385,3.6639958952238487
+16,Data Analyst [Fixed Term Contract- 12 months],Sales,75,71.33754935473583,3.6624506452641725
+17,GRM Data Analyst,Finance,75,71.34188099706512,3.658119002934882
+19,Data Analyst,Analyst,70,73.6079375518353,3.607937551835306
+125,SDE 1 - Android,Information Technology and Engineering,66,69.60414405417956,3.6041440541795566
+105,Oracle Utilities Developer &amp; Administrator,Information Technology,62,65.60398568794986,3.6039856879498586
+96,Technical Support and DevOps Engineer,Information Technology,71,67.39626621953096,3.6037337804690424
+61,Software Engineer,Information Technology,65,68.60039974804626,3.6003997480462573
+187,Assistant Manager - Product Marketing,Marketing and Sales,72,68.40066532004292,3.5993346799570816
+129,Frontend Developer,Engineering and Information Technology,80,76.40076771596476,3.5992322840352386
+116,Sr Talent Acquisition Manager,Human Resources,62,65.59240188165113,3.592401881651128
+70,Web Developer,Engineering and Information Technology,78,74.41321740423825,3.586782595761747
+79,Machine Learning Engineer / Data Scientist,Engineering and Information Technology,72,75.58637666175977,3.586376661759772
+151,"Program Manager/Senior Member, Program Management (GAI Tech)",Management,73,69.42873068496581,3.5712693150341863
+175,Python+Vue Developer,Engineering and Information Technology,73,69.4358304309824,3.5641695690175936
+129,Machine Learning Engineer / Data Scientist,Engineering and Information Technology,62,65.55795150363154,3.5579515036315428
+171,"Data Science- Analyst, Search",Engineering and Information Technology,66,69.53604136619246,3.536041366192464
+94,"Senior/Staff Machine Learning Engineer - Bidding (Bangkok based, relocation provided)",Engineering and Information Technology,68,71.52599142137282,3.5259914213728223
+83,Software Test Engineer,Engineering and Information Technology,66,69.52529483342747,3.5252948334274663
+151,DevOps Engineer,Engineering and Information Technology,66,69.524088093157,3.5240880931570047
+178,Frontend Developer / Vue.JS Developer,Engineering and Information Technology,66,69.5197718917782,3.5197718917782055
+183,Frontend Developer,Engineering and Information Technology,66,69.5197718917782,3.5197718917782055
+151,Founding Engineer,Engineering and Information Technology,73,69.5197718917782,3.4802281082217945
+178,MERN Developer,Engineering and Information Technology,73,69.524088093157,3.4759119068429953
+96,Adobe Campaign Classic Developer,Engineering and Information Technology,75,71.52950722755963,3.470492772440366
+116,Assistant Manager- Sales- Pune,Sales and Business Development,64,67.4643241657098,3.4643241657097974
+149,"Software Engineer - Java, Spring Boot and Microservices",Engineering and Information Technology,73,69.542647452726,3.4573525472739988
+116,DEVOPS ENGINEER - CLOUD &amp; CI/CD - VOIS,Engineering and Information Technology,81,77.56329242666756,3.4367075733324413
+165,HR Manager,Human Resources,62,65.43193843910646,3.4319384391064602
+68,Senior Director Clinical Data Management,Information Technology,72,68.57430151584035,3.4256984841596534
+129,AI Application Developers,Engineering and Information Technology,71,67.5839399342013,3.4160600657987032
+31,Data Analyst,Information Technology,71,67.5839399342013,3.4160600657987032
+105,Front End Developer,Engineering and Information Technology,71,67.5839399342013,3.4160600657987032
+19,Java API Developer,Engineering and Information Technology,73,69.59151719880826,3.408482801191738
+94,Bagger,Other,63,66.4027500148506,3.4027500148505965
+79,Zimetrics - Java AWS Developer,Information Technology,78,74.59760015527613,3.402399844723874
+76,Software Engineer,Information Technology and Engineering,73,76.39773760129201,3.3977376012920075
+183,Backend Engineer,Engineering,66,69.38825391767189,3.3882539176718893
+166,Site Reliability Engineer,Engineering and Information Technology,68,71.38657931024765,3.3865793102476545
+16,Software Engineer - Optimizely Developer,Engineering and Information Technology,72,68.61460184213803,3.385398157861971
+69,Fresher - Software Development Engineer,"Engineering, Information Technology, and Project Management",71,67.64358164848497,3.356418351515032
+187,Frontend Developer - React.js,Information Technology and Engineering,66,69.353825381334,3.353825381334005
+151,React Developer,Engineering,68,71.34379853129253,3.343798531292535
+149,Java Developer,Engineering and Information Technology,73,69.66704343978883,3.332956560211173
+175,Frontend Developer,Engineering and Information Technology,73,69.66704343978883,3.332956560211173
+105,Java Back-end Developer,Engineering and Information Technology,73,69.6883593917307,3.3116406082693004
+68,Java Developer,Other,72,68.70289598138395,3.2971040186160536
+56,Full Stack Developer,Engineering and Information Technology,83,79.70517546774835,3.2948245322516527
+96,Frontend Developer / Vue.JS Developer,Engineering and Information Technology,66,69.28095901557582,3.2809590155758173
+46,Cloud Engineer I,Engineering and Information Technology,66,69.25883464744854,3.2588346474485377
+151,Angular Developer,Engineering and Information Technology,68,71.25237820322815,3.2523782032281474
+96,Java Developer,Engineering and Information Technology,66,69.21211706677553,3.2121170667755337
+16,Full Stack Developer India,Information Technology and Engineering,80,76.78958953728956,3.210410462710442
+105,Area Manager - Medical equipment Finance/Senior Area Manager - Medical equipment Finance,Finance and Sales,66,69.20815726535619,3.208157265356192
+96,Full stack developer,Engineering and Information Technology,66,69.20780086539673,3.2078008653967345
+77,Data Analyst – Microsoft Fabric/Pyspark,Information Technology,75,71.82335042149354,3.1766495785064564
+105,DEVOPS ENGINEER - CLOUD &amp; CI/CD - VOIS,Engineering and Information Technology,83,79.82978606306347,3.170213936936534
+31,Full Stack developer,Information Technology and Finance,82,78.85297767447415,3.147022325525853
+19,Site Reliability Engineer,Engineering and Information Technology,74,77.11880088977398,3.118800889773979
+77,Data Analyst – SQL/Power BI,Information Technology,72,75.10141609546925,3.101416095469247
+133,"Software Engineer, Commerce Frontend",Engineering and Information Technology,73,69.90855796238185,3.091442037618151
+133,Web Developer,Engineering and Information Technology,73,69.90855796238185,3.091442037618151
+66,Junior Programmer,Engineering and Information Technology,65,68.08980062698565,3.0898006269856495
+85,Cloud Engineer - Azure Administrator (m/f/d),Engineering and Information Technology,73,69.91287416376065,3.087125836239352
+175,Returnship Opportunity - .Net / Angular (front end technologies) - Developer,Engineering and Information Technology,73,69.9255099158503,3.0744900841497014
+61,DEVELOPER L4,Engineering and Information Technology,65,68.07159280258608,3.071592802586082
+133,Mobile Developer,Information Technology,73,69.92864367510026,3.071356324899739
+70,Applications Developer (Location - Chennai) - Fullstack Angular &amp; &gt;net,Engineering and Information Technology,74,77.04368685699438,3.043686856994384
+67,"Intermediate Applications Developer(Chennai) - Java, Angular, Sql, Db2, Ejb, Spring MVC",Engineering and Information Technology,70,66.96149016976487,3.038509830235128
+178,"Staff Data Engineer – Display Marketing Team (Bangkok based, relocation provided)",Information Technology,70,66.97852012875465,3.0214798712453472
+76,Mobile App Developer,Engineering and Information Technology,64,66.9882450415178,2.9882450415178
+178,Full Stack Engineer - Java and React JS,Engineering and Information Technology,66,68.97306016404995,2.9730601640499543
+151,Endpoint Engineer - Modern Endpoint &amp; Mobility,Engineering and Information Technology,64,66.96596361975936,2.965963619759364
+129,Data Analytics Trainee,Information Technology,72,69.04812892575873,2.951871074241268
+175,Angular Developer,Engineering and Information Technology,72,69.05604720826292,2.9439527917370754
+125,移动端开发工程师（iOS &amp; Android）,Information Technology,72,69.05604720826292,2.9439527917370754
+57,"AI Native Senior Engineer, Full Stack - Senior Associate",Engineering and Information Technology,74,71.05661445801528,2.943385541984725
+149,DEVELOPER L4,Engineering and Information Technology,67,69.93520973311884,2.935209733118839
+57,React Js Developer,Engineering and Information Technology,78,75.07061432216892,2.9293856778310783
+57,Mobile Application Developer,Information Technology,68,70.92627432396594,2.9262743239659414
+94,Data Analyst,Information Technology,76,73.07379292874356,2.9262070712564423
+16,Analyst - Java Developer,Engineering and Information Technology,67,69.92276005647362,2.9227600564736207
+79,Senior Engineer / Assistant Manager - Sales,Sales and Business Development,66,68.9226268291859,2.9226268291859014
+151,Marketing - Sales Executive,Sales and Business Development,66,68.9226268291859,2.9226268291859014
+175,Data Engineer,Information Technology,72,69.081474708824,2.918525291175996
+136,AngularJS/.Net Developer,Information Technology,67,69.91287416376065,2.912874163760648
+17,Software Engineer,Information Technology,67,69.8921604321959,2.892160432195894
+94,Data Analyst,"Analyst, Business Development, and Consulting",67,69.8894804110484,2.889480411048396
+10,AI Full Stack Engineer,Information Technology,74,71.13209938520664,2.8679006147933563
+175,DEVOPS ENGINEER - CLOUD &amp; CI/CD - VOIS,Engineering and Information Technology,66,68.86084901374973,2.8608490137497284
+79,Sr. Technologist - Smart Manufacturing (81172863),Information Technology,64,66.84169844590977,2.8416984459097705
+105,Social Media Manager,Marketing and Sales,64,66.83932716470508,2.8393271647050824
+96,Business Development Manager,Sales,63,65.79147857008792,2.791478570087918
+116,Full-Stack Developer,Engineering and Information Technology,71,73.78388888111527,2.783888881115274
+105,Frontend Engineer,Information Technology and Engineering,67,69.77823836783968,2.778238367839677
+83,AI Full Stack Engineer,Information Technology,76,73.23921784642395,2.760782153576045
+129,Account Manager,"Customer Service, Advertising, and Administrative",66,68.75232951060622,2.7523295106062164
+159,Principal Data Engineer – MDM &amp; Governance,Information Technology,67,69.71470580298914,2.714705802989144
+96,Software Engineer I,Information Technology and Engineering,70,67.34755242680512,2.652447573194877
+10,Cloud Engineer I,Engineering and Information Technology,81,78.35072417835458,2.6492758216454178
+105,Devops / System/ IT / Infrastrucutre Engineer,Engineering and Information Technology,81,78.35072417835458,2.6492758216454178
+31,Assistant Manager- Sales- Pune,Sales and Business Development,64,66.64812476791825,2.6481247679182474
+70,Data Analyst,Analyst,71,73.6079375518353,2.607937551835306
+178,AREA BUSINESS MANAGER (BDM FTL Sales),Business Development and Sales,62,64.59614064373427,2.596140643734273
+136,Assistant Manager - India Prime,Other,70,67.40970384937329,2.5902961506267133
+129,Immediate Hiring I Power Platform Developer I PAN India I Hybrid,Engineering and Information Technology,65,67.5839399342013,2.5839399342012968
+105,Immediate Hiring I Power Platform Developer I PAN India I Hybrid,Engineering and Information Technology,65,67.5839399342013,2.5839399342012968
+70,Frontend Developers,Engineering and Information Technology,83,80.42424069892056,2.5757593010794437
+178,Growth Marketing Manager,Marketing,72,69.42873068496581,2.5712693150341863
+178,Urgent Hiring for Digital Marketing Executive/Location-Mumbai/WFO/Salary-Upto 4lpa/Need 2+yrs of exp into Digital Marketing/Need Immediate joiners,"Advertising, Marketing, and Strategy/Planning",72,69.42873068496581,2.5712693150341863
+116,ZSM - Pune,Other,68,65.43193843910646,2.5680615608935398
+46,Power Automate Developer,Information Technology,66,68.56496223792843,2.5649622379284267
+79,HR Generalist,Human Resources,64,66.53123801322067,2.5312380132206727
+76,Technical Support and DevOps Engineer,Information Technology,68,70.53092699806515,2.530926998065155
+31,Cloud Security Engineer,Information Technology,67,69.5197718917782,2.5197718917782055
+129,Devops / System/ IT / Infrastrucutre Engineer,Engineering and Information Technology,67,69.5197718917782,2.5197718917782055
+68,Data &amp; Analytics Engineer,Information Technology,76,73.54033525792592,2.4596647420740823
+133,Lead - Client Solutions,"Consulting, Information Technology, and Sales",63,65.42249079252015,2.4224907925201506
+149,"Technical Product Manager, Observability Domain",Product Management and Marketing,66,68.40350589429934,2.403505894299343
+69,"Merchandiser - Harrison, OH",Marketing and Sales,64,66.4027500148506,2.4027500148505965
+105,General Manager,Management and Manufacturing,60,62.401073098162016,2.4010730981620156
+57,Oracle Utilities Developer &amp; Administrator,Information Technology,68,65.60398568794986,2.3960143120501414
+151,Area Sales Manager - Pune,Sales and Business Development,67,64.6305172718835,2.3694827281164947
+153,Data Analyst,"Analyst, Business Development, and Consulting",77,74.63783633550028,2.362163664499718
+175,"Technical Product Manager, LLM/ML Domain",Product Management and Marketing,66,63.732812532572446,2.2671874674275543
+46,DEVELOPER L4,Engineering and Information Technology,71,68.75448431203249,2.2455156879675116
+70,MAUI Developer,Engineering and Information Technology,64,66.24169679351434,2.241696793514336
+94,Data Analyst – SQL/Power BI,Information Technology,76,73.75998972700235,2.240010272997651
+69,"Technical Product Manager, Observability Domain",Product Management and Marketing,71,68.7684441149936,2.231555885006401
+153,Returnship Opportunity - .Net / Angular (front end technologies) - Developer,Engineering and Information Technology,72,69.77823836783968,2.221761632160323
+16,Full Stack Developer,Other,71,73.21496493837135,2.2149649383713523
+19,Software Developer,Engineering and Information Technology,73,70.78766337998057,2.2123366200194283
+16,Senior Research Scientist - Polyester,Research,63,65.20970884612507,2.209708846125068
+96,Analyst - Java Developer,Engineering and Information Technology,67,69.20780086539673,2.2078008653967345
+151,Senior Manager- KAM- Enterprise,Sales and Business Development,69,71.19150461524951,2.1915046152495137
+171,Application Developer – Cloud FullStack,Information Technology,62,64.17471865886611,2.1747186588661123
+76,React Js Developer,Engineering and Information Technology,71,68.83006230010686,2.16993769989314
+76,General Manager - Sales - GO/JC/2290/2026,Sales and Business Development,62,64.16902107368294,2.1690210736829414
+85,Returnship Opportunity - .Net / Angular (front end technologies) - Developer,Engineering and Information Technology,68,70.16702443844332,2.1670244384433204
+126,AREA BUSINESS MANAGER (BDM FTL Sales),Business Development and Sales,60,62.14823666122968,2.1482366612296815
+16,IN- Associate_ JAVA DEVELOPER _AppTech_Advisory_Airoli,Engineering and Information Technology,72,69.85793348997694,2.1420665100230565
+105,LeanCore DevOps Engineer,Engineering and Information Technology,82,79.86085948844455,2.1391405115554534
+105,Platform Engineer-Devops,Engineering and Information Technology,82,79.86085948844455,2.1391405115554534
+94,Data Analyst [Fixed Term Contract- 12 months],Sales,72,69.86752662905471,2.1324733709452914
+56,UI Angular Developer [DNA],Engineering and Information Technology,79,76.87381072176706,2.1261892782329426
+96,"Assistant Mgr, Sales",Sales,64,66.12179921733721,2.1217992173372124
+94,Assistant Manager - Product Marketing,Marketing and Sales,65,67.11961561848895,2.1196156184889503
+165,ReactJS Developer,Engineering and Information Technology,66,68.1184226936397,2.118422693639701
+69,Mobile Developer,Information Technology,70,67.88616899571673,2.11383100428327
+67,Data Governance Analyst [T500-25533],Engineering and Information Technology,72,69.8894804110484,2.110519588951604
+69,Data Governance Analyst [T500-25533],Engineering and Information Technology,72,69.8894804110484,2.110519588951604
+187,Software Development Engineer - Frontend,Engineering and Information Technology,72,69.91880707795558,2.0811929220444227
+94,Data Analyst,Analyst,72,74.06195261827574,2.0619526182757397
+57,Data Analytics Trainee,Information Technology,67,69.04812892575873,2.048128925758732
+94,Software Engineer - Backend,Engineering and Information Technology,75,72.96806955563773,2.031930444362274
+129,Android Developer - Shenzhen based,Information Technology,69,71.02120729666983,2.0212072966698287
+105,AREA BUSINESS MANAGER (BDM FTL Sales),Business Development and Sales,62,63.99421243033518,1.9942124303351818
+105,ReactJs Developer,Information Technology,73,71.01257541250565,1.9874245874943455
+83,"Intermediate Applications Developer(Chennai) - Java, Angular, Sql, Db2, Ejb, Spring MVC",Engineering and Information Technology,66,67.98692809889671,1.986928098896712
+151,Data Engineer,Information Technology,73,71.0221497186909,1.9778502813091023
+153,Junior Full Stack Engineer – React,Engineering and Information Technology,67,68.97306016404995,1.9730601640499543
+125,Software Test Engineer,Engineering and Information Technology,69,67.03290191319175,1.9670980868082495
+61,DEVELOPER L4,Engineering and Information Technology,68,69.9581532596992,1.958153259699202
+149,移动端开发工程师（iOS &amp; Android）,Information Technology,71,69.05604720826292,1.9439527917370754
+61,Data Engineer,Information Technology,72,73.94261706189216,1.9426170618921645
+187,Software Developer,Engineering and Information Technology,68,69.90490321319432,1.9049032131943164
+116,Oracle Utilities Developer &amp; Administrator,Information Technology,67,68.89703927568567,1.897039275685671
+165,"Data Science- Analyst, Search",Engineering and Information Technology,76,74.12398340372874,1.8760165962712563
+178,Frontend Developer,Information Technology and Product Management,73,71.13209938520664,1.8679006147933563
+129,Software Development Engineer - Backend,Engineering and Information Technology,68,69.851701069835,1.851701069835002
+66,Oracle Utilities Developer &amp; Administrator,Information Technology,67,68.83443694249691,1.8344369424969074
+116,Intermediate Applications Developer - Full Stack Dot Net,Engineering and Information Technology,71,69.20780086539673,1.7921991346032655
+153,Devops Engineer (AWS),Engineering and Information Technology,68,69.77823836783968,1.778238367839677
+19,"Software Engineer, Backend- Platform",Engineering and Information Technology,70,71.75127341286743,1.7512734128674339
+151,Mobile Developer,Information Technology,73,71.25237820322815,1.7476217967718526
+138,Data Engineer,Information Technology,66,67.73267227891007,1.7326722789100728
+77,Data Analyst (LAAD or APLD),Analyst,72,73.71360882617668,1.7136088261766815
+77,Senior Data Analyst,Information Technology,72,73.71360882617668,1.7136088261766815
+105,Full Stack Engineer,Consulting,67,68.68714827862173,1.6871482786217342
+76,"Data Analyst (SQL,HDFS, Hive)",Analyst,72,73.68589144046086,1.685891440460864
+138,"Lead Software Engineer, Back End - L5 (Bangkok based - Relocation provided)",Engineering and Information Technology,69,70.67210685642209,1.67210685642209
+149,FRONT END DEVELOPER,Engineering and Information Technology,68,69.66704343978883,1.6670434397888272
+149,Executive - Python,Business Development and Sales,66,67.66399589522385,1.6639958952238487
+187,Software Test Engineer - IXLI,Engineering,75,73.34642180565724,1.6535781943427565
+138,Data Engineer,Information Technology,73,71.34846859452556,1.6515314054744437
+76,"Data Engineer (PySpark, Database, Python)",Information Technology,76,77.62042535732904,1.6204253573290401
+77,Data Analytics Trainee,Information Technology,72,73.6186758534728,1.6186758534727943
+138,Data Analyst [Fixed Term Contract- 12 months],Sales,73,71.38592004257474,1.6140799574252611
+10,Immediate Hiring I Power Platform Developer I PAN India I Hybrid,Engineering and Information Technology,66,67.5839399342013,1.5839399342012968
+125,Android Developer,Engineering and Information Technology,68,66.42064458428433,1.5793554157156677
+17,Full Stack Developer India,Information Technology and Engineering,72,73.55257254218067,1.5525725421806698
+16,SAAS Developer,Information Technology,74,75.5328511374164,1.5328511374164009
+31,Program Manager,Project Management and Information Technology,71,69.47338755663976,1.5266124433602357
+129,Zimetrics - Java AWS Developer,Information Technology,68,69.5197718917782,1.5197718917782055
+76,Zimetrics - Java AWS Developer,Information Technology,68,69.5197718917782,1.5197718917782055
+153,Zimetrics - Java AWS Developer,Information Technology,71,69.5197718917782,1.4802281082217945
+153,Devops / System/ IT / Infrastrucutre Engineer,Engineering and Information Technology,71,69.5197718917782,1.4802281082217945
+151,Unit Manager - BFS Direct/Senior Unit Manager - BFS Direct,Management and Manufacturing,68,69.47338755663976,1.4733875566397643
+69,DevOps Engineer,Engineering and Information Technology,79,77.5350931591932,1.4649068408068047
+129,Zoho Developer (Deluge scripting),Engineering and Information Technology,66,64.5426832726343,1.4573167273656935
+69,Engineer II - Devops,Engineering and Information Technology,81,82.4410902924406,1.441090292440606
+94,Data analyst - Associate 2,Information Technology,66,67.43165763136697,1.4316576313669742
+159,Data analyst - Associate 2,Information Technology,66,67.43165763136697,1.4316576313669742
+46,Returnship Opportunity - Java / Angular(Fullstack) - Developer,Engineering and Information Technology,71,69.59151719880826,1.408482801191738
+17,NodeJS Developer,Engineering and Information Technology,81,79.61288145548764,1.3871185445123615
+56,Sr Talent Acquisition Manager,Human Resources,66,64.63407089907999,1.3659291009200132
+105,Machine Learning Engineer / Data Scientist,Engineering and Information Technology,73,74.36513837109779,1.3651383710977854
+105,Lead Angular Frontend Software Engineer,Engineering and Information Technology,70,71.36469280684575,1.3646928068457527
+31,Fullstack PHP Developer,Engineering and Information Technology,78,76.66599800724833,1.3340019927516664
+79,LeanCore DevOps Engineer,Engineering and Information Technology,76,77.31473411511563,1.3147341151156269
+10,Java Front End Developer,Information Technology,68,69.30636667064243,1.3063666706424328
+16,"Full-Stack Developer, AI Applications",Engineering and Information Technology,79,80.29812925859169,1.2981292585916862
+83,Data Analyst [Fixed Term Contract- 12 months],Sales,76,74.70259464440225,1.2974053555977463
+68,Software Engineer,Information Technology,66,67.22330358009039,1.2233035800903878
+165,Software Engineer,Information Technology and Engineering,70,68.78438562227903,1.2156143777209678
+96,"Software Engineer (Python, AWS)",Engineering and Information Technology,77,78.17135385073686,1.171353850736864
+105,DevOps Engineer,Engineering and Information Technology,81,79.82978606306347,1.170213936936534
+79,Software Engineer (Backend),Engineering,72,70.8340882103684,1.1659117896315934
+94,Data Engineer,Information Technology,73,71.84740492728417,1.152595072715826
+10,DevOps Site Reliability Engineer,Engineering and Information Technology,81,79.86085948844455,1.1391405115554534
+166,Returnship Opportunity - .Net / Angular (front end technologies) - Developer,Engineering and Information Technology,70,68.88540281841665,1.114597181583349
+133,ReactJS Developer,Engineering and Information Technology,71,69.89070111910254,1.1092988808974553
+57,"Associate Specialist, Data Analytics",Information Technology,73,71.89105578265747,1.1089442173425255
+83,Full Stack Engineer,Engineering and Information Technology,71,69.92276005647362,1.0772399435263793
+31,"Back End Staff Software Engineer (Bangkok based, Relocation provided)",Engineering and Information Technology,69,67.92700052351104,1.0729994764889597
+149,Net Developer angular,Engineering and Information Technology,64,65.07295453849733,1.0729545384973278
+136,Frontend Developer,Information Technology and Product Management,71,69.92864367510026,1.0713563248997389
+116,Director Data Science,Information Technology,70,71.05943593372464,1.059435933724643
+159,Senior HR Generalist - Americas,Human Resources,69,67.96046457682715,1.0395354231728504
+85,DevOps Engineer,Engineering and Information Technology,69,67.96046457682715,1.0395354231728504
+85,Adobe Campaign Classic Developer,Engineering and Information Technology,72,70.97348732310611,1.026512676893887
+77,Data Analyst [Fixed Term Contract- 12 months],Sales,72,72.98514337720965,0.9851433772096527
+151,Site Reliability Engineer,Engineering and Information Technology,68,68.97306016404995,0.9730601640499543
+153,DevOps Site Reliability Engineer,Engineering and Information Technology,68,68.97306016404995,0.9730601640499543
+151,Node JS Developer,Engineering and Information Technology,68,68.97306016404995,0.9730601640499543
+149,Key Account Manager,"Sales, Marketing, and Business Development",65,65.93839739171898,0.9383973917189792
+79,Software Test Engineer(Manual+Automation),Engineering and Information Technology,68,68.9226268291859,0.9226268291859014
+76,Data Analyst,"Analyst, Business Development, and Consulting",74,73.09068238688737,0.9093176131126341
+133,"Software Engineer (Python, AWS)",Engineering and Information Technology,69,69.90855796238185,0.9085579623818489
+69,Java API Developer,Engineering and Information Technology,68,68.88540281841665,0.8854028184166509
+133,Full Stack Developer,Engineering and Information Technology,68,68.88393967228417,0.8839396722841713
+94,"Associate Specialist, Data Analytics",Information Technology,74,74.86964880314257,0.8696488031425673
+17,DevOps Engineer (GCP),Engineering and Information Technology,78,77.14484800032766,0.8551519996723442
+133,"Software Engineer, Backend- Platform",Engineering and Information Technology,71,70.14916759516402,0.8508324048359839
+69,"Technical Product Manager, LLM/ML Domain",Product Management and Marketing,68,68.83443694249691,0.8344369424969074
+129,IN_Associate_ Full Stack Developer (Frontend + Java)_Data and Analytics_Advisory_Mumbai,Engineering and Information Technology,76,75.17418776084365,0.8258122391563489
+105,DEVOPS ENGINEER,Engineering and Information Technology,75,74.1755056249049,0.8244943750950995
+129,Lead Angular Frontend Software Engineer,Engineering and Information Technology,76,75.17726150041528,0.822738499584716
+149,Senior Product Manager,Product Management,64,63.22366590438934,0.7763340956106575
+129,Android Developer,Engineering and Information Technology,68,68.75232951060622,0.7523295106062164
+31,"Technical Product Manager, Observability Domain",Product Management and Marketing,67,66.24879895785396,0.751201042146036
+165,Program Manager,Information Technology,73,72.26375236794816,0.7362476320518425
+19,Java Developer,Information Technology,75,74.27700254784712,0.7229974521528817
+166,DevOps Engineer,Engineering and Information Technology,66,66.71588253172733,0.7158825317273312
+31,Senior Director Clinical Data Management,Information Technology,66,65.29600090914235,0.7039990908576499
+105,Principal Data Engineer – MDM &amp; Governance,Information Technology,70,70.7032169488063,0.7032169488063005
+178,Lead - Client Solutions,"Consulting, Information Technology, and Sales",64,63.322110198649135,0.6778898013508652
+187,Backend Engineer,Engineering,70,69.34006564705795,0.6599343529420452
+67,Program Manager,Project Management and Information Technology,66,66.6506249699278,0.6506249699278044
+166,Associate Software Engineer,Engineering and Information Technology,75,74.35336336280601,0.6466366371939927
+153,Performance Marketing Manager,Marketing and Sales,67,67.64606039737173,0.6460603973717269
+79,"Technical Product Manager, LLM/ML Domain",Product Management and Marketing,67,66.36234347550639,0.6376565244936074
+166,Cloud Engineer - Azure Administrator (m/f/d),Engineering and Information Technology,68,68.63125254373398,0.6312525437339787
+94,"AI Native Senior Engineer, Full Stack - Senior Associate",Engineering and Information Technology,69,69.62736945215715,0.6273694521571542
+166,Zimetrics - Java AWS Developer,Information Technology,68,68.62693634235518,0.6269363423551795
+166,Assistant Manager- Sales- Pune,Sales and Business Development,67,67.61583745883506,0.6158374588350597
+16,MAUI Developer,Engineering and Information Technology,68,68.61460184213803,0.614601842138029
+16,Python+Vue Developer,Engineering and Information Technology,80,79.414312639648,0.5856873603519972
+129,Cloud Engineer,Engineering and Information Technology,67,67.5839399342013,0.5839399342012968
+76,Lead Software Engineer - Back End (FinTech) (Bangkok based - Relocation provided),Engineering and Information Technology,68,68.58046689811763,0.5804668981176349
+67,Full Stack Engineer,Other,71,70.42568845576923,0.5743115442307669
+83,"Technical Product Manager, Observability Domain",Product Management and Marketing,72,71.45133482878573,0.5486651712142674
+133,Senior Manager - Social Media Marketing,Marketing,69,68.45515878886155,0.5448412111384471
+129,Vue.js / Vue 3 Frontend Developer,Engineering and Information Technology,79,78.45729310961055,0.5427068903894536
+85,Senior Product Manager,Product Management,69,68.45977813405632,0.5402218659436784
+151,Applications Developer (Location - Chennai) - Fullstack Angular &amp; &gt;net,Engineering and Information Technology,74,73.46471857320175,0.5352814267982495
+79,Full stack developer,Engineering and Information Technology,69,69.5197718917782,0.5197718917782055
+77,ZSM - Pune,Other,63,63.46938174665976,0.4693817466597565
+175,Data Engineer,Information Technology,69,68.54515210123493,0.4548478987650668
+76,Senior Sales Manager - Mortgage,Finance and Sales,68,67.5839399342013,0.41606006579870325
+138,Software (Mobile) Engineer,Information Technology,68,68.4105019171876,0.4105019171876023
+61,Data Governance Analyst [T500-25533],Engineering and Information Technology,71,71.40787382456843,0.40787382456842636
+178,Full Stack developer,Information Technology and Finance,72,72.40306754487722,0.4030675448772172
+178,Data Analyst [Fixed Term Contract- 12 months],Sales,69,69.38511564826774,0.38511564826774247
+17,"Back End Staff Software Engineer (Bangkok based, Relocation provided)",Engineering and Information Technology,74,74.38043230762861,0.3804323076286096
+31,LeanCore DevOps Engineer,Engineering and Information Technology,71,71.36469280684575,0.36469280684575267
+166,Data Analyst,"Analyst, Business Development, and Consulting",74,74.351552919564,0.3515529195639999
+187,Data Analyst,Information Technology,72,72.34455819571198,0.34455819571198276
+68,Flutter App Developer,Information Technology,68,68.30568041970619,0.3056804197061922
+149,Associate Director - Private Markets Operations,Management and Manufacturing,67,66.71260053268672,0.2873994673132785
+61,Technical Support and DevOps Engineer,Information Technology,75,74.71520261112795,0.2847973888720503
+16,"Technical Product Manager, Observability Domain",Product Management and Marketing,69,68.72007342715469,0.2799265728453122
+116,"Smart Working - AI Powered Mobile App Developer, (Remote, Full-Time) [AS198] ( 2-0 yrs )",Engineering and Information Technology,67,67.23076560990368,0.23076560990368478
+96,"Senior/Staff Machine Learning Engineer - Bidding (Bangkok based, relocation provided)",Engineering and Information Technology,71,71.22918596964892,0.22918596964892402
+76,Senior Product Manager,Product Management,63,63.22366590438934,0.22366590438934253
+105,Software Engineer (L1),Engineering and Information Technology,70,69.77823836783968,0.22176163216032307
+116,LeanCore DevOps Engineer,Engineering and Information Technology,77,77.20957986279616,0.20957986279616136
+159,"Technical Product Manager, Observability Domain",Product Management and Marketing,74,73.79275573859591,0.20724426140408525
+159,"Technical Product Manager, Private Cloud Domain",Product Management and Marketing,74,73.79275573859591,0.20724426140408525
+10,Lead Software Engineer - Back End (FinTech) (Bangkok based - Relocation provided),Engineering and Information Technology,70,70.1956972779637,0.19569727796370273
+19,Zimetrics - Java AWS Developer,Information Technology,74,73.80908390082091,0.19091609917909125
+76,Data Engineer,Information Technology,74,74.1882944107855,0.18829441078550246
+76,Data Analyst – Microsoft Fabric/Pyspark,Information Technology,72,71.82335042149354,0.17664957850645635
+166,DevOps Engineer - Remote Work | REF#284447,Information Technology,66,66.16846485188887,0.16846485188887073
+159,"Technical Product Manager, LLM/ML Domain",Product Management and Marketing,69,68.83443694249691,0.16556305750309264
+94,GRM Data Analyst,Finance,74,74.11038598407598,0.11038598407597533
+68,Full-Stack Software Engineer,Engineering and Information Technology,82,82.10099037562308,0.1009903756230841
+61,SDE 1 - Android,Information Technology and Engineering,70,69.91287416376065,0.08712583623935188
+175,"Data Engineer (PySpark, Database, Python)",Information Technology,69,69.05604720826292,0.05604720826292464
+175,Frontend Engineer,Engineering,69,69.05604720826292,0.05604720826292464
+77,"Staff Data Engineer – Display Marketing Team (Bangkok based, relocation provided)",Information Technology,68,67.95354303984794,0.04645696015205658
+105,DevOps Engineer,Engineering and Information Technology,80,79.95816705790853,0.04183294209147448
+66,Copilot Studio Developer,Engineering and Information Technology,68,67.96046457682715,0.039535423172850415
+171,Unit Manager - BFS Direct/Senior Unit Manager - BFS Direct,Management and Manufacturing,67,67.03290191319175,0.03290191319175051
+79,Area Manager - Retail EMI Business - Payments/Senior Area Manager - Retail EMI Business - Payments,Sales and Business Development,66,65.99354747518747,0.006452524812530669
+17,Software Developer,Engineering and Information Technology,73,72.99837320393533,0.0016267960646700885

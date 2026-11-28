@@ -1,0 +1,6 @@
+profile_id,title,job_function,Actual_Score,Predicted_Score,Absolute_Error
+153,Program Manager,Project Management and Information Technology,90,69.20815726535619,20.791842734643808
+159,Program Manager,Project Management and Information Technology,89,68.45515878886155,20.544841211138447
+165,Full Stack Developer,Information Technology and Engineering,88,69.33728398548391,18.662716014516093
+178,Node Developer,Engineering and Information Technology,88,69.5197718917782,18.480228108221795
+129,Android / IOS Application Developer,Engineering and Information Technology,89,70.92627432396594,18.07372567603406

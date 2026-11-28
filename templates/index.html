@@ -1,0 +1,206 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Resume Matcher</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 30px 15px;
+            font-family: Arial, sans-serif;
+            background: #f3f5f9;
+            color: #263247;
+        }
+
+        .container {
+            max-width: 850px;
+            margin: auto;
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 18px rgba(0,0,0,0.08);
+        }
+
+        h1 {
+            text-align: center;
+            color: #243b65;
+            margin-bottom: 8px;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #68758a;
+            margin-bottom: 30px;
+        }
+
+        label {
+            display: block;
+            font-weight: bold;
+            margin: 20px 0 8px;
+        }
+
+        textarea {
+            width: 100%;
+            min-height: 150px;
+            padding: 12px;
+            border: 1px solid #ccd3df;
+            border-radius: 7px;
+            font-size: 14px;
+            resize: vertical;
+        }
+
+        input[type="file"] {
+            margin: 8px 0;
+        }
+
+        button {
+            width: 100%;
+            padding: 14px;
+            margin-top: 25px;
+            border: none;
+            border-radius: 7px;
+            background: #315caa;
+            color: white;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #244985;
+        }
+
+        .result {
+            margin-top: 30px;
+            padding: 22px;
+            background: #f0f5ff;
+            border-radius: 9px;
+        }
+
+        .score {
+            font-size: 32px;
+            font-weight: bold;
+            color: #244985;
+        }
+
+        .result h3 {
+            color: #243b65;
+            margin-bottom: 8px;
+        }
+
+        .result ul {
+            line-height: 1.8;
+        }
+
+        .error {
+            margin-top: 20px;
+            padding: 12px;
+            background: #ffe9e9;
+            color: #a32222;
+            border-radius: 7px;
+        }
+
+        .note {
+            margin-top: 25px;
+            text-align: center;
+            color: #7a8494;
+            font-size: 12px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>AI Resume Matcher</h1>
+
+    <p class="subtitle">
+        Intelligent Candidate–Job Suitability Evaluation
+    </p>
+
+    <form method="POST" enctype="multipart/form-data">
+
+        <label>Upload Resume (PDF)</label>
+        <input type="file" name="resume_pdf" accept=".pdf">
+
+        <label>Or Enter Resume Text</label>
+        <textarea name="resume_text"
+                  placeholder="Paste your resume details here..."></textarea>
+
+        <label>Job Description</label>
+        <textarea name="job_description"
+                  placeholder="Paste the job description here..."
+                  required></textarea>
+
+        <button type="submit">Analyze Resume</button>
+
+    </form>
+
+    {% if error %}
+        <div class="error">
+            {{ error }}
+        </div>
+    {% endif %}
+
+    {% if result %}
+
+    <div class="result">
+
+        <h2>Analysis Result</h2>
+
+        <p class="score">{{ result.score }}/100</p>
+
+        <h3>Suitability: {{ result.category }}</h3>
+
+        <h3>Matched Skills</h3>
+        {% if result.matched_skills %}
+            <ul>
+                {% for skill in result.matched_skills %}
+                    <li>{{ skill }}</li>
+                {% endfor %}
+            </ul>
+        {% else %}
+            <p>No matched skills detected.</p>
+        {% endif %}
+
+        <h3>Missing Extracted Job Skills</h3>
+        {% if result.missing_mandatory_requirements %}
+            <ul>
+                {% for skill in result.missing_mandatory_requirements %}
+                    <li>{{ skill }}</li>
+                {% endfor %}
+            </ul>
+        {% else %}
+            <p>No missing extracted job skills detected.</p>
+        {% endif %}
+
+        <h3>Experience Assessment</h3>
+        <p>{{ result.experience_assessment }}</p>
+
+        <h3>Qualification Assessment</h3>
+        <p>{{ result.qualification_assessment }}</p>
+
+        <h3>Explanation</h3>
+        <p>{{ result.explanation }}</p>
+
+    </div>
+
+    {% endif %}
+
+    <p class="note">
+        AI-generated suitability estimates are decision-support information,
+        not a final hiring decision.
+    </p>
+
+</div>
+
+</body>
+</html>
